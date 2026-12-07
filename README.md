@@ -10,6 +10,17 @@ Data Analyst with a background in financial analysis. I build Power BI dashboard
 
 ## Projects
 
+### [Sales & Returns Executive Dashboard — multi-channel e-commerce](03-sales-returns-dashboard/)
+**Real work project, rebuilt on synthetic data**
+
+A one-page executive dashboard for a DTC brand selling on Shopify, Amazon and Wayfair: sales and return rate vs. last year, contribution margin with allocated P&L costs, and insight cards written by DAX.
+
+`multi-channel model` `return-rate analytics` `contribution margin` `dynamic text` `Python data generator`
+
+[![Sales & Returns dashboard](03-sales-returns-dashboard/images/01_executive_summary.png)](03-sales-returns-dashboard/)
+
+---
+
 ### 🏆 [Flavorful Insights: Northwind Traders Q2 2015 KPI Dashboard](01-maven-northwind-challenge/)
 **Finalist, Maven Northwind Challenge (Maven Analytics, 2023)**
 

@@ -1,0 +1,1322 @@
+{
+ "0_ID_Shopify": {
+  "cols": [
+   {
+    "src": "id",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "orderId",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "orderName",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "shippingRegion",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "orderDate",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "orderStatus",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "saleChannelId",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Marketplace",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Country",
+    "calc": false,
+    "dt": "string"
+   }
+  ]
+ },
+ "01_Orders_Shopify": {
+  "cols": [
+   {
+    "src": "id",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "orderId",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "transactionType",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "dateTime",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "sku",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "skuClean",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "quantity",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "grosSales",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "discounts",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "netSales",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "taxes",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "returns",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "shipping",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "adjustment",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "grossSalesWithDiscount",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "cogs",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "cogsReturns",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "margin",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "qtySold",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "qtyReturned",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "netQty",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Marketplace",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "price",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Freight",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Price_COGS",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Freigh_Price",
+    "calc": false,
+    "dt": "double"
+   }
+  ]
+ },
+ "02_Returns_Shopify": {
+  "cols": [
+   {
+    "src": "id",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "orderId",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "transactionType",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "dateTime",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "sku",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "skuClean",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "quantity",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "grosSales",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "discounts",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "netSales",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "taxes",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "returns",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "shipping",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "adjustment",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "grossSalesWithDiscount",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "cogs",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "cogsReturns",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "margin",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "qtySold",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "qtyReturned",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "netQty",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Marketplace",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "dateTime _2",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "price",
+    "calc": false,
+    "dt": "double"
+   }
+  ]
+ },
+ "0_ID_Shopify_CA": {
+  "cols": [
+   {
+    "src": "id",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "orderId",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "saleChannelId",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "orderName",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "orderStatus",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "shippingRegion",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "orderDate",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "Marketplace",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Country",
+    "calc": false,
+    "dt": "string"
+   }
+  ]
+ },
+ "01_Orders_Shopify_CA": {
+  "cols": [
+   {
+    "src": "id",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "orderId",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "transactionType",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "dateTime",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "sku",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "skuClean",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "quantity",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "grosSales",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "discounts",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "netSales",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "taxes",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "returns",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "shipping",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "adjustment",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "grossSalesWithDiscount",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "cogs",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "cogsReturns",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "margin",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "qtySold",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "qtyReturned",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "netQty",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "COGS Calculated",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Date_Key_Currency_Rate",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Rate",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "GrossSales_USD",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Marketplace",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "GrossSalesWithDiscountUSD",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "shippingRegion",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Сведено",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "price",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Freight",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Discount_USD",
+    "calc": false,
+    "dt": "double"
+   }
+  ]
+ },
+ "02_Returns_Shopify_CA": {
+  "cols": [
+   {
+    "src": "id",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "orderId",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "transactionType",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "dateTime",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "sku",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "skuClean",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "quantity",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "grosSales",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "discounts",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "netSales",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "taxes",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "returns",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "shipping",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "adjustment",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "grossSalesWithDiscount",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "cogs",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "cogsReturns",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "margin",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "qtySold",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "qtyReturned",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "netQty",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Date_Key_Currency_Rate",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Rate",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Returns_USD",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "dateTime 2",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "Marketplace",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "price",
+    "calc": false,
+    "dt": "double"
+   }
+  ]
+ },
+ "ID_Amazon_US": {
+  "cols": [
+   {
+    "src": "date/time2",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "order id",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Marketplace",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Country",
+    "calc": false,
+    "dt": "string"
+   }
+  ]
+ },
+ "Amazon_US_Orders": {
+  "cols": [
+   {
+    "src": "date/time",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "settlement id",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "type",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "order id",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "sku",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "quantity",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "order state",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "product sales",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Marketplace",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "price",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Freight",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "promotional rebates",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Ship to Amazon",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "2022Jan1-2022Dec31CustomUnifiedTransaction.csv",
+    "calc": false,
+    "dt": "string"
+   }
+  ]
+ },
+ "Amazon_US_Returns": {
+  "cols": [
+   {
+    "src": "date/time",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "settlement id",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "type",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "order id",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "sku",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "quantity",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "order state",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "product sales",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Marketplace",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "price",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "2022Jan1-2022Dec31CustomUnifiedTransaction.csv",
+    "calc": false,
+    "dt": "string"
+   }
+  ]
+ },
+ "ID_Amzon_CA": {
+  "cols": [
+   {
+    "src": "date/time.1.1",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "type",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "order id",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Marketplace",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Country",
+    "calc": false,
+    "dt": "string"
+   }
+  ]
+ },
+ "Amazon_CA_Orders": {
+  "cols": [
+   {
+    "src": "2023Jan1-2023Dec31CustomTransaction.csv",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "date/time",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "settlement id",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "type",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "order id",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "quantity",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "order state",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "product sales",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "sku",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Date_Key",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Rate",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Sales USD",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "price",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Freight",
+    "calc": false,
+    "dt": "double"
+   }
+  ]
+ },
+ "Amazon_CA_Returns": {
+  "cols": [
+   {
+    "src": "2023Jan1-2023Dec31CustomTransaction.csv",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "date/time",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "settlement id",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "type",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "order id",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "sku",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "quantity",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "order state",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "product sales",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Date_Key",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Rate",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Returns USD",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "price",
+    "calc": false,
+    "dt": "double"
+   }
+  ]
+ },
+ "00_Wayfair_ID": {
+  "cols": [
+   {
+    "src": "PO Number",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "PO Date",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "Country",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Marketplace",
+    "calc": false,
+    "dt": "string"
+   }
+  ]
+ },
+ "01_Wayfair_Sales": {
+  "cols": [
+   {
+    "src": "Source.Name",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Warehouse Name",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Store Name",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "PO Number",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "PO Date",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "Order Status",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "SKU",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Quantity",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "Wholesale Price",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Sales",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "price",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Freight",
+    "calc": false,
+    "dt": "double"
+   }
+  ]
+ },
+ "02_Wayfair Returns": {
+  "cols": [
+   {
+    "src": "PO number",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Settlement date",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "Status",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "sku",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Product Cost Amount",
+    "calc": false,
+    "dt": "decimal"
+   },
+   {
+    "src": "Total Deduction Amount",
+    "calc": false,
+    "dt": "decimal"
+   },
+   {
+    "src": "price",
+    "calc": false,
+    "dt": "double"
+   }
+  ]
+ },
+ "Mappings_new": {
+  "cols": [
+   {
+    "src": "sku",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "ColorCode",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "product_collection",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "product",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "color",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "price",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "unitsInBox",
+    "calc": false,
+    "dt": "int64"
+   },
+   {
+    "src": "boxCode",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "volume",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "ABC",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Main Color",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Subgroup",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "collection_Cut",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Size Group",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Price Group",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Product&Color",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Color&Code",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Копия ColorCode.1",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "SKU name",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "cards4",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "cards5",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Freight",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "cards6",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Ship to Amazon",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "SkuPart",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Sale Price",
+    "calc": false,
+    "dt": "string"
+   }
+  ]
+ },
+ "Country": {
+  "cols": [
+   {
+    "src": "Country",
+    "calc": false,
+    "dt": "string"
+   }
+  ]
+ },
+ "Marketplace": {
+  "cols": [
+   {
+    "src": "Marketplace",
+    "calc": false,
+    "dt": "string"
+   }
+  ]
+ },
+ "Income_Statement": {
+  "cols": [
+   {
+    "src": "Account",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Date",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "Sum",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Group",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Marketplace",
+    "calc": false,
+    "dt": "string"
+   },
+   {
+    "src": "Country",
+    "calc": false,
+    "dt": "string"
+   }
+  ]
+ },
+ "CAD_USD_Historical_Data": {
+  "cols": [
+   {
+    "src": "Date",
+    "calc": false,
+    "dt": "dateTime"
+   },
+   {
+    "src": "Rate",
+    "calc": false,
+    "dt": "double"
+   },
+   {
+    "src": "Date_Key",
+    "calc": false,
+    "dt": "string"
+   }
+  ]
+ }
+}
