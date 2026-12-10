@@ -1,0 +1,817 @@
+WeekStart,Type,Sales
+2023-01-02,Email flows,5894.54
+2023-01-02,Email campaigns,2672.86
+2023-01-02,SEO organic,1965.14
+2023-01-02,Influencers,2587.41
+2023-01-09,Email flows,5462.11
+2023-01-09,Email campaigns,2471.55
+2023-01-09,SEO organic,1844.95
+2023-01-09,Influencers,2550.55
+2023-01-16,Email flows,4359.23
+2023-01-16,Email campaigns,2518.77
+2023-01-16,SEO organic,1984.7
+2023-01-16,Influencers,2097.92
+2023-01-23,Email flows,4958.43
+2023-01-23,Email campaigns,2681.28
+2023-01-23,SEO organic,1643.45
+2023-01-23,Influencers,2273.48
+2023-01-30,Email flows,5671.37
+2023-01-30,Email campaigns,3336.46
+2023-01-30,SEO organic,1897.33
+2023-01-30,Influencers,2542.56
+2023-02-06,Email flows,4092.49
+2023-02-06,Email campaigns,2543.09
+2023-02-06,SEO organic,1587.6
+2023-02-06,Influencers,2091.09
+2023-02-13,Email flows,4542.36
+2023-02-13,Email campaigns,2943.85
+2023-02-13,SEO organic,1644.21
+2023-02-13,Influencers,2191.97
+2023-02-20,Email flows,4995.05
+2023-02-20,Email campaigns,2868.49
+2023-02-20,SEO organic,1579.31
+2023-02-20,Influencers,2406.5
+2023-02-27,Email flows,5584.97
+2023-02-27,Email campaigns,2917.59
+2023-02-27,SEO organic,2019.1
+2023-02-27,Influencers,2460.29
+2023-03-06,Email flows,6248.02
+2023-03-06,Email campaigns,3181.33
+2023-03-06,SEO organic,1822.21
+2023-03-06,Influencers,2374.81
+2023-03-13,Email flows,6139.8
+2023-03-13,Email campaigns,2531.26
+2023-03-13,SEO organic,2144.18
+2023-03-13,Influencers,2771.67
+2023-03-20,Email flows,4574.15
+2023-03-20,Email campaigns,2965.89
+2023-03-20,SEO organic,1999.63
+2023-03-20,Influencers,2555.05
+2023-03-27,Email flows,5679.91
+2023-03-27,Email campaigns,3252.11
+2023-03-27,SEO organic,1866.62
+2023-03-27,Influencers,2395.08
+2023-04-03,Email flows,6222.28
+2023-04-03,Email campaigns,3055.5
+2023-04-03,SEO organic,2505.52
+2023-04-03,Influencers,3094.32
+2023-04-10,Email flows,5596.96
+2023-04-10,Email campaigns,3847.43
+2023-04-10,SEO organic,2268.25
+2023-04-10,Influencers,3020.01
+2023-04-17,Email flows,4740.54
+2023-04-17,Email campaigns,2740.73
+2023-04-17,SEO organic,1948.65
+2023-04-17,Influencers,2526.96
+2023-04-24,Email flows,5576.82
+2023-04-24,Email campaigns,2406.11
+2023-04-24,SEO organic,1620.13
+2023-04-24,Influencers,2360.56
+2023-05-01,Email flows,4926.29
+2023-05-01,Email campaigns,2965.67
+2023-05-01,SEO organic,1699.1
+2023-05-01,Influencers,2612.16
+2023-05-08,Email flows,5440.74
+2023-05-08,Email campaigns,2837.05
+2023-05-08,SEO organic,1924.19
+2023-05-08,Influencers,2738.24
+2023-05-15,Email flows,5297.75
+2023-05-15,Email campaigns,2786.44
+2023-05-15,SEO organic,1755.71
+2023-05-15,Influencers,2300.16
+2023-05-22,Email flows,4955.4
+2023-05-22,Email campaigns,2716.34
+2023-05-22,SEO organic,2152.95
+2023-05-22,Influencers,2291.9
+2023-05-29,Email flows,4785.87
+2023-05-29,Email campaigns,2997.41
+2023-05-29,SEO organic,1976.52
+2023-05-29,Influencers,2054.54
+2023-06-05,Email flows,4193.56
+2023-06-05,Email campaigns,2778.45
+2023-06-05,SEO organic,1586.3
+2023-06-05,Influencers,2189.39
+2023-06-12,Email flows,4722.3
+2023-06-12,Email campaigns,2618.31
+2023-06-12,SEO organic,2069.63
+2023-06-12,Influencers,2037.59
+2023-06-19,Email flows,4406.24
+2023-06-19,Email campaigns,2295.89
+2023-06-19,SEO organic,1578.35
+2023-06-19,Influencers,2216.91
+2023-06-26,Email flows,4591.17
+2023-06-26,Email campaigns,2970.12
+2023-06-26,SEO organic,1673.4
+2023-06-26,Influencers,2275.44
+2023-07-03,Email flows,4655.16
+2023-07-03,Email campaigns,2688.63
+2023-07-03,SEO organic,2011.89
+2023-07-03,Influencers,2558.81
+2023-07-10,Email flows,6217.99
+2023-07-10,Email campaigns,2718.91
+2023-07-10,SEO organic,2043.33
+2023-07-10,Influencers,2230.8
+2023-07-17,Email flows,6277.81
+2023-07-17,Email campaigns,2736.6
+2023-07-17,SEO organic,1977.74
+2023-07-17,Influencers,2397.83
+2023-07-24,Email flows,5364.94
+2023-07-24,Email campaigns,2409.9
+2023-07-24,SEO organic,1817.94
+2023-07-24,Influencers,2470.34
+2023-07-31,Email flows,6126.98
+2023-07-31,Email campaigns,2838.69
+2023-07-31,SEO organic,2011.53
+2023-07-31,Influencers,2506.31
+2023-08-07,Email flows,5709.48
+2023-08-07,Email campaigns,3784.3
+2023-08-07,SEO organic,2722.35
+2023-08-07,Influencers,2754.15
+2023-08-14,Email flows,6552.18
+2023-08-14,Email campaigns,3634.33
+2023-08-14,SEO organic,2286.36
+2023-08-14,Influencers,2819.53
+2023-08-21,Email flows,4983.53
+2023-08-21,Email campaigns,2571.93
+2023-08-21,SEO organic,1596.2
+2023-08-21,Influencers,2197.17
+2023-08-28,Email flows,4784.64
+2023-08-28,Email campaigns,2758.76
+2023-08-28,SEO organic,2084.3
+2023-08-28,Influencers,2582.57
+2023-09-04,Email flows,4753.35
+2023-09-04,Email campaigns,2575.23
+2023-09-04,SEO organic,1929.95
+2023-09-04,Influencers,2314.81
+2023-09-11,Email flows,6718.41
+2023-09-11,Email campaigns,3600.99
+2023-09-11,SEO organic,2250.93
+2023-09-11,Influencers,2930.39
+2023-09-18,Email flows,5587.44
+2023-09-18,Email campaigns,3448.29
+2023-09-18,SEO organic,1918.74
+2023-09-18,Influencers,2775.0
+2023-09-25,Email flows,3951.07
+2023-09-25,Email campaigns,2385.87
+2023-09-25,SEO organic,1672.63
+2023-09-25,Influencers,2086.19
+2023-10-02,Email flows,7330.86
+2023-10-02,Email campaigns,3305.93
+2023-10-02,SEO organic,2265.19
+2023-10-02,Influencers,2674.48
+2023-10-09,Email flows,6024.14
+2023-10-09,Email campaigns,3005.77
+2023-10-09,SEO organic,1954.0
+2023-10-09,Influencers,2599.39
+2023-10-16,Email flows,6771.09
+2023-10-16,Email campaigns,3472.69
+2023-10-16,SEO organic,2544.16
+2023-10-16,Influencers,2918.17
+2023-10-23,Email flows,6799.64
+2023-10-23,Email campaigns,3835.21
+2023-10-23,SEO organic,2418.48
+2023-10-23,Influencers,2512.97
+2023-10-30,Email flows,7958.85
+2023-10-30,Email campaigns,4606.72
+2023-10-30,SEO organic,2492.87
+2023-10-30,Influencers,3715.08
+2023-11-06,Email flows,8252.42
+2023-11-06,Email campaigns,3497.46
+2023-11-06,SEO organic,2937.32
+2023-11-06,Influencers,3414.21
+2023-11-13,Email flows,8562.44
+2023-11-13,Email campaigns,4076.82
+2023-11-13,SEO organic,2800.24
+2023-11-13,Influencers,3135.91
+2023-11-20,Email flows,8482.74
+2023-11-20,Email campaigns,9721.99
+2023-11-20,SEO organic,2828.86
+2023-11-20,Influencers,3834.92
+2023-11-27,Email flows,8092.78
+2023-11-27,Email campaigns,8314.6
+2023-11-27,SEO organic,2851.22
+2023-11-27,Influencers,4113.84
+2023-12-04,Email flows,8279.38
+2023-12-04,Email campaigns,3512.82
+2023-12-04,SEO organic,2260.11
+2023-12-04,Influencers,3615.98
+2023-12-11,Email flows,6122.04
+2023-12-11,Email campaigns,3339.36
+2023-12-11,SEO organic,2135.18
+2023-12-11,Influencers,2906.18
+2023-12-18,Email flows,7608.8
+2023-12-18,Email campaigns,3308.32
+2023-12-18,SEO organic,2226.51
+2023-12-18,Influencers,3494.95
+2023-12-25,Email flows,7022.46
+2023-12-25,Email campaigns,3406.41
+2023-12-25,SEO organic,2289.74
+2023-12-25,Influencers,3288.69
+2024-01-01,Email flows,5060.19
+2024-01-01,Email campaigns,3039.18
+2024-01-01,SEO organic,2291.59
+2024-01-01,Influencers,2202.65
+2024-01-08,Email flows,6308.56
+2024-01-08,Email campaigns,4163.76
+2024-01-08,SEO organic,2776.82
+2024-01-08,Influencers,3567.89
+2024-01-15,Email flows,6101.0
+2024-01-15,Email campaigns,3490.99
+2024-01-15,SEO organic,2534.32
+2024-01-15,Influencers,2404.82
+2024-01-22,Email flows,5846.23
+2024-01-22,Email campaigns,3710.48
+2024-01-22,SEO organic,1875.98
+2024-01-22,Influencers,2491.62
+2024-01-29,Email flows,5496.34
+2024-01-29,Email campaigns,3373.54
+2024-01-29,SEO organic,2106.94
+2024-01-29,Influencers,2346.61
+2024-02-05,Email flows,5440.5
+2024-02-05,Email campaigns,3201.61
+2024-02-05,SEO organic,1951.69
+2024-02-05,Influencers,2289.11
+2024-02-12,Email flows,4839.04
+2024-02-12,Email campaigns,3027.57
+2024-02-12,SEO organic,1639.67
+2024-02-12,Influencers,2560.37
+2024-02-19,Email flows,5682.76
+2024-02-19,Email campaigns,2859.05
+2024-02-19,SEO organic,2081.97
+2024-02-19,Influencers,2951.37
+2024-02-26,Email flows,6361.35
+2024-02-26,Email campaigns,2869.38
+2024-02-26,SEO organic,2030.77
+2024-02-26,Influencers,3024.06
+2024-03-04,Email flows,5848.87
+2024-03-04,Email campaigns,3305.43
+2024-03-04,SEO organic,2292.64
+2024-03-04,Influencers,2812.12
+2024-03-11,Email flows,6383.96
+2024-03-11,Email campaigns,3046.9
+2024-03-11,SEO organic,2106.48
+2024-03-11,Influencers,2529.29
+2024-03-18,Email flows,5587.18
+2024-03-18,Email campaigns,3105.23
+2024-03-18,SEO organic,2241.09
+2024-03-18,Influencers,2718.99
+2024-03-25,Email flows,5708.06
+2024-03-25,Email campaigns,3011.2
+2024-03-25,SEO organic,1860.74
+2024-03-25,Influencers,2641.56
+2024-04-01,Email flows,5295.85
+2024-04-01,Email campaigns,2933.93
+2024-04-01,SEO organic,2234.81
+2024-04-01,Influencers,2707.0
+2024-04-08,Email flows,5890.43
+2024-04-08,Email campaigns,3016.13
+2024-04-08,SEO organic,1994.7
+2024-04-08,Influencers,3233.97
+2024-04-15,Email flows,5307.43
+2024-04-15,Email campaigns,2820.32
+2024-04-15,SEO organic,2085.47
+2024-04-15,Influencers,2225.16
+2024-04-22,Email flows,4575.16
+2024-04-22,Email campaigns,2840.76
+2024-04-22,SEO organic,1741.82
+2024-04-22,Influencers,2095.71
+2024-04-29,Email flows,6811.05
+2024-04-29,Email campaigns,3765.01
+2024-04-29,SEO organic,2051.21
+2024-04-29,Influencers,2716.82
+2024-05-06,Email flows,4607.48
+2024-05-06,Email campaigns,2367.56
+2024-05-06,SEO organic,1874.87
+2024-05-06,Influencers,2546.79
+2024-05-13,Email flows,6467.88
+2024-05-13,Email campaigns,3352.76
+2024-05-13,SEO organic,2230.82
+2024-05-13,Influencers,2653.06
+2024-05-20,Email flows,6194.93
+2024-05-20,Email campaigns,2992.85
+2024-05-20,SEO organic,2295.85
+2024-05-20,Influencers,2835.32
+2024-05-27,Email flows,6027.28
+2024-05-27,Email campaigns,2699.05
+2024-05-27,SEO organic,2228.33
+2024-05-27,Influencers,2750.43
+2024-06-03,Email flows,4760.61
+2024-06-03,Email campaigns,2972.22
+2024-06-03,SEO organic,2154.7
+2024-06-03,Influencers,2455.41
+2024-06-10,Email flows,5790.1
+2024-06-10,Email campaigns,3501.75
+2024-06-10,SEO organic,2312.22
+2024-06-10,Influencers,3023.78
+2024-06-17,Email flows,5705.81
+2024-06-17,Email campaigns,2851.19
+2024-06-17,SEO organic,2179.19
+2024-06-17,Influencers,2618.98
+2024-06-24,Email flows,4996.65
+2024-06-24,Email campaigns,3441.76
+2024-06-24,SEO organic,1814.79
+2024-06-24,Influencers,2489.64
+2024-07-01,Email flows,5235.65
+2024-07-01,Email campaigns,3041.59
+2024-07-01,SEO organic,2011.0
+2024-07-01,Influencers,2542.08
+2024-07-08,Email flows,4527.18
+2024-07-08,Email campaigns,3111.69
+2024-07-08,SEO organic,2029.58
+2024-07-08,Influencers,2339.32
+2024-07-15,Email flows,6205.85
+2024-07-15,Email campaigns,2966.45
+2024-07-15,SEO organic,2379.01
+2024-07-15,Influencers,2244.64
+2024-07-22,Email flows,5273.64
+2024-07-22,Email campaigns,2732.21
+2024-07-22,SEO organic,2142.79
+2024-07-22,Influencers,2513.81
+2024-07-29,Email flows,6118.63
+2024-07-29,Email campaigns,2792.66
+2024-07-29,SEO organic,2314.21
+2024-07-29,Influencers,2840.8
+2024-08-05,Email flows,6571.71
+2024-08-05,Email campaigns,3460.24
+2024-08-05,SEO organic,2580.31
+2024-08-05,Influencers,2542.94
+2024-08-12,Email flows,6559.57
+2024-08-12,Email campaigns,3714.31
+2024-08-12,SEO organic,2209.61
+2024-08-12,Influencers,3381.23
+2024-08-19,Email flows,7580.4
+2024-08-19,Email campaigns,3724.45
+2024-08-19,SEO organic,2864.16
+2024-08-19,Influencers,3123.44
+2024-08-26,Email flows,6387.93
+2024-08-26,Email campaigns,3383.55
+2024-08-26,SEO organic,2291.96
+2024-08-26,Influencers,2760.12
+2024-09-02,Email flows,5835.86
+2024-09-02,Email campaigns,3324.4
+2024-09-02,SEO organic,2447.99
+2024-09-02,Influencers,3273.05
+2024-09-09,Email flows,7567.03
+2024-09-09,Email campaigns,4008.38
+2024-09-09,SEO organic,2470.54
+2024-09-09,Influencers,2654.61
+2024-09-16,Email flows,5100.66
+2024-09-16,Email campaigns,2985.03
+2024-09-16,SEO organic,1961.16
+2024-09-16,Influencers,2799.8
+2024-09-23,Email flows,6242.65
+2024-09-23,Email campaigns,3653.0
+2024-09-23,SEO organic,2503.53
+2024-09-23,Influencers,3164.6
+2024-09-30,Email flows,6577.23
+2024-09-30,Email campaigns,4353.28
+2024-09-30,SEO organic,2159.4
+2024-09-30,Influencers,3349.59
+2024-10-07,Email flows,8252.71
+2024-10-07,Email campaigns,4417.88
+2024-10-07,SEO organic,2664.72
+2024-10-07,Influencers,3511.48
+2024-10-14,Email flows,5999.11
+2024-10-14,Email campaigns,2775.63
+2024-10-14,SEO organic,2058.24
+2024-10-14,Influencers,2472.01
+2024-10-21,Email flows,6797.77
+2024-10-21,Email campaigns,3312.75
+2024-10-21,SEO organic,2191.05
+2024-10-21,Influencers,3060.14
+2024-10-28,Email flows,7997.48
+2024-10-28,Email campaigns,4434.1
+2024-10-28,SEO organic,3189.95
+2024-10-28,Influencers,3996.39
+2024-11-04,Email flows,7168.85
+2024-11-04,Email campaigns,4669.55
+2024-11-04,SEO organic,2971.7
+2024-11-04,Influencers,3342.81
+2024-11-11,Email flows,9127.12
+2024-11-11,Email campaigns,5323.16
+2024-11-11,SEO organic,3480.88
+2024-11-11,Influencers,3629.65
+2024-11-18,Email flows,9860.98
+2024-11-18,Email campaigns,12472.41
+2024-11-18,SEO organic,3847.68
+2024-11-18,Influencers,4968.62
+2024-11-25,Email flows,10568.4
+2024-11-25,Email campaigns,12860.92
+2024-11-25,SEO organic,3908.55
+2024-11-25,Influencers,5326.96
+2024-12-02,Email flows,8086.92
+2024-12-02,Email campaigns,4107.09
+2024-12-02,SEO organic,3049.79
+2024-12-02,Influencers,4036.09
+2024-12-09,Email flows,7495.28
+2024-12-09,Email campaigns,3454.7
+2024-12-09,SEO organic,2246.23
+2024-12-09,Influencers,2976.42
+2024-12-16,Email flows,7360.95
+2024-12-16,Email campaigns,4073.31
+2024-12-16,SEO organic,2981.51
+2024-12-16,Influencers,3454.79
+2024-12-23,Email flows,8583.29
+2024-12-23,Email campaigns,5052.12
+2024-12-23,SEO organic,2719.26
+2024-12-23,Influencers,3891.31
+2024-12-30,Email flows,6379.99
+2024-12-30,Email campaigns,3806.76
+2024-12-30,SEO organic,2535.09
+2024-12-30,Influencers,2891.59
+2025-01-06,Email flows,6734.64
+2025-01-06,Email campaigns,3548.37
+2025-01-06,SEO organic,2256.32
+2025-01-06,Influencers,3121.15
+2025-01-13,Email flows,7199.12
+2025-01-13,Email campaigns,4130.58
+2025-01-13,SEO organic,2539.53
+2025-01-13,Influencers,3305.94
+2025-01-20,Email flows,6021.14
+2025-01-20,Email campaigns,3517.85
+2025-01-20,SEO organic,2635.55
+2025-01-20,Influencers,2841.18
+2025-01-27,Email flows,7320.64
+2025-01-27,Email campaigns,3846.2
+2025-01-27,SEO organic,2039.23
+2025-01-27,Influencers,2827.46
+2025-02-03,Email flows,6559.78
+2025-02-03,Email campaigns,3767.24
+2025-02-03,SEO organic,2571.45
+2025-02-03,Influencers,2874.83
+2025-02-10,Email flows,5816.9
+2025-02-10,Email campaigns,3846.94
+2025-02-10,SEO organic,2450.91
+2025-02-10,Influencers,2457.79
+2025-02-17,Email flows,5011.1
+2025-02-17,Email campaigns,3601.82
+2025-02-17,SEO organic,2285.94
+2025-02-17,Influencers,2871.11
+2025-02-24,Email flows,7084.1
+2025-02-24,Email campaigns,3621.3
+2025-02-24,SEO organic,2544.91
+2025-02-24,Influencers,3077.45
+2025-03-03,Email flows,7654.91
+2025-03-03,Email campaigns,4597.67
+2025-03-03,SEO organic,2777.4
+2025-03-03,Influencers,3889.23
+2025-03-10,Email flows,6752.58
+2025-03-10,Email campaigns,3905.92
+2025-03-10,SEO organic,2493.91
+2025-03-10,Influencers,3871.05
+2025-03-17,Email flows,7760.67
+2025-03-17,Email campaigns,4133.06
+2025-03-17,SEO organic,2508.3
+2025-03-17,Influencers,3484.75
+2025-03-24,Email flows,8046.3
+2025-03-24,Email campaigns,3884.86
+2025-03-24,SEO organic,2507.79
+2025-03-24,Influencers,2863.42
+2025-03-31,Email flows,6158.7
+2025-03-31,Email campaigns,4050.7
+2025-03-31,SEO organic,2720.01
+2025-03-31,Influencers,2954.41
+2025-04-07,Email flows,6416.06
+2025-04-07,Email campaigns,3103.39
+2025-04-07,SEO organic,2150.96
+2025-04-07,Influencers,2965.62
+2025-04-14,Email flows,6077.8
+2025-04-14,Email campaigns,2909.33
+2025-04-14,SEO organic,2263.04
+2025-04-14,Influencers,2644.45
+2025-04-21,Email flows,8128.2
+2025-04-21,Email campaigns,4531.27
+2025-04-21,SEO organic,2515.58
+2025-04-21,Influencers,2908.25
+2025-04-28,Email flows,6591.63
+2025-04-28,Email campaigns,2816.49
+2025-04-28,SEO organic,1897.03
+2025-04-28,Influencers,3043.66
+2025-05-05,Email flows,7664.74
+2025-05-05,Email campaigns,3652.61
+2025-05-05,SEO organic,2465.43
+2025-05-05,Influencers,3099.04
+2025-05-12,Email flows,7248.29
+2025-05-12,Email campaigns,3112.32
+2025-05-12,SEO organic,2632.67
+2025-05-12,Influencers,3432.61
+2025-05-19,Email flows,6925.93
+2025-05-19,Email campaigns,3392.18
+2025-05-19,SEO organic,2358.87
+2025-05-19,Influencers,2435.77
+2025-05-26,Email flows,7464.17
+2025-05-26,Email campaigns,3677.64
+2025-05-26,SEO organic,2216.75
+2025-05-26,Influencers,3284.32
+2025-06-02,Email flows,7049.58
+2025-06-02,Email campaigns,3410.03
+2025-06-02,SEO organic,1988.5
+2025-06-02,Influencers,3006.61
+2025-06-09,Email flows,5384.69
+2025-06-09,Email campaigns,2671.49
+2025-06-09,SEO organic,1714.5
+2025-06-09,Influencers,2558.28
+2025-06-16,Email flows,5592.86
+2025-06-16,Email campaigns,3925.12
+2025-06-16,SEO organic,2439.21
+2025-06-16,Influencers,2855.55
+2025-06-23,Email flows,7348.57
+2025-06-23,Email campaigns,3983.79
+2025-06-23,SEO organic,2138.81
+2025-06-23,Influencers,2831.41
+2025-06-30,Email flows,7128.26
+2025-06-30,Email campaigns,4320.5
+2025-06-30,SEO organic,2812.71
+2025-06-30,Influencers,2826.63
+2025-07-07,Email flows,7402.46
+2025-07-07,Email campaigns,3744.99
+2025-07-07,SEO organic,2851.79
+2025-07-07,Influencers,3748.69
+2025-07-14,Email flows,7237.2
+2025-07-14,Email campaigns,3939.69
+2025-07-14,SEO organic,3049.35
+2025-07-14,Influencers,3367.64
+2025-07-21,Email flows,6659.02
+2025-07-21,Email campaigns,3442.51
+2025-07-21,SEO organic,2467.32
+2025-07-21,Influencers,3740.88
+2025-07-28,Email flows,6053.74
+2025-07-28,Email campaigns,3647.83
+2025-07-28,SEO organic,2433.81
+2025-07-28,Influencers,2789.47
+2025-08-04,Email flows,7232.38
+2025-08-04,Email campaigns,3903.98
+2025-08-04,SEO organic,2714.14
+2025-08-04,Influencers,3251.86
+2025-08-11,Email flows,8555.15
+2025-08-11,Email campaigns,3893.34
+2025-08-11,SEO organic,2543.99
+2025-08-11,Influencers,2933.82
+2025-08-18,Email flows,7841.18
+2025-08-18,Email campaigns,3933.6
+2025-08-18,SEO organic,2687.82
+2025-08-18,Influencers,3289.49
+2025-08-25,Email flows,7389.56
+2025-08-25,Email campaigns,3705.45
+2025-08-25,SEO organic,2698.9
+2025-08-25,Influencers,3565.26
+2025-09-01,Email flows,7567.16
+2025-09-01,Email campaigns,3362.31
+2025-09-01,SEO organic,2342.82
+2025-09-01,Influencers,2977.26
+2025-09-08,Email flows,8203.17
+2025-09-08,Email campaigns,3499.94
+2025-09-08,SEO organic,2410.42
+2025-09-08,Influencers,3202.93
+2025-09-15,Email flows,8393.67
+2025-09-15,Email campaigns,4627.69
+2025-09-15,SEO organic,3079.28
+2025-09-15,Influencers,4039.62
+2025-09-22,Email flows,7387.75
+2025-09-22,Email campaigns,3857.16
+2025-09-22,SEO organic,2483.78
+2025-09-22,Influencers,2787.77
+2025-09-29,Email flows,7728.01
+2025-09-29,Email campaigns,4110.54
+2025-09-29,SEO organic,2724.3
+2025-09-29,Influencers,2992.12
+2025-10-06,Email flows,7845.28
+2025-10-06,Email campaigns,3294.22
+2025-10-06,SEO organic,2256.45
+2025-10-06,Influencers,3090.56
+2025-10-13,Email flows,9531.48
+2025-10-13,Email campaigns,4077.06
+2025-10-13,SEO organic,2877.27
+2025-10-13,Influencers,4236.6
+2025-10-20,Email flows,6831.59
+2025-10-20,Email campaigns,4075.02
+2025-10-20,SEO organic,2672.96
+2025-10-20,Influencers,3244.53
+2025-10-27,Email flows,9569.45
+2025-10-27,Email campaigns,4569.14
+2025-10-27,SEO organic,3650.09
+2025-10-27,Influencers,4547.53
+2025-11-03,Email flows,8289.82
+2025-11-03,Email campaigns,4934.57
+2025-11-03,SEO organic,3716.74
+2025-11-03,Influencers,4686.66
+2025-11-10,Email flows,10784.32
+2025-11-10,Email campaigns,4947.85
+2025-11-10,SEO organic,3858.0
+2025-11-10,Influencers,4738.34
+2025-11-17,Email flows,9265.68
+2025-11-17,Email campaigns,10919.86
+2025-11-17,SEO organic,4013.18
+2025-11-17,Influencers,5139.06
+2025-11-24,Email flows,12302.48
+2025-11-24,Email campaigns,13859.65
+2025-11-24,SEO organic,4292.6
+2025-11-24,Influencers,4502.45
+2025-12-01,Email flows,7869.69
+2025-12-01,Email campaigns,5369.83
+2025-12-01,SEO organic,3354.07
+2025-12-01,Influencers,3387.75
+2025-12-08,Email flows,8459.1
+2025-12-08,Email campaigns,5095.5
+2025-12-08,SEO organic,3185.11
+2025-12-08,Influencers,3717.68
+2025-12-15,Email flows,7999.52
+2025-12-15,Email campaigns,5106.11
+2025-12-15,SEO organic,3066.93
+2025-12-15,Influencers,3534.77
+2025-12-22,Email flows,7852.63
+2025-12-22,Email campaigns,4713.33
+2025-12-22,SEO organic,3434.24
+2025-12-22,Influencers,3514.59
+2025-12-29,Email flows,8264.49
+2025-12-29,Email campaigns,3939.73
+2025-12-29,SEO organic,2717.69
+2025-12-29,Influencers,4139.35
+2026-01-05,Email flows,6248.0
+2026-01-05,Email campaigns,3847.65
+2026-01-05,SEO organic,2722.3
+2026-01-05,Influencers,2849.84
+2026-01-12,Email flows,6277.35
+2026-01-12,Email campaigns,3383.62
+2026-01-12,SEO organic,2678.47
+2026-01-12,Influencers,3674.14
+2026-01-19,Email flows,7205.93
+2026-01-19,Email campaigns,3311.17
+2026-01-19,SEO organic,2729.74
+2026-01-19,Influencers,3021.81
+2026-01-26,Email flows,8916.42
+2026-01-26,Email campaigns,4011.71
+2026-01-26,SEO organic,2722.83
+2026-01-26,Influencers,3875.76
+2026-02-02,Email flows,6640.41
+2026-02-02,Email campaigns,4092.09
+2026-02-02,SEO organic,2414.21
+2026-02-02,Influencers,3142.07
+2026-02-09,Email flows,7542.21
+2026-02-09,Email campaigns,3904.48
+2026-02-09,SEO organic,2715.21
+2026-02-09,Influencers,3475.85
+2026-02-16,Email flows,8858.23
+2026-02-16,Email campaigns,4164.98
+2026-02-16,SEO organic,2704.57
+2026-02-16,Influencers,3510.23
+2026-02-23,Email flows,7100.35
+2026-02-23,Email campaigns,4180.75
+2026-02-23,SEO organic,2540.33
+2026-02-23,Influencers,3350.77
+2026-03-02,Email flows,9242.49
+2026-03-02,Email campaigns,4009.62
+2026-03-02,SEO organic,3233.9
+2026-03-02,Influencers,4041.83
+2026-03-09,Email flows,7676.65
+2026-03-09,Email campaigns,4212.08
+2026-03-09,SEO organic,2784.75
+2026-03-09,Influencers,4066.45
+2026-03-16,Email flows,9204.52
+2026-03-16,Email campaigns,4196.7
+2026-03-16,SEO organic,2701.75
+2026-03-16,Influencers,3766.63
+2026-03-23,Email flows,9475.84
+2026-03-23,Email campaigns,4170.96
+2026-03-23,SEO organic,3304.24
+2026-03-23,Influencers,3614.7
+2026-03-30,Email flows,7174.61
+2026-03-30,Email campaigns,4478.89
+2026-03-30,SEO organic,2667.86
+2026-03-30,Influencers,3259.84
+2026-04-06,Email flows,8125.82
+2026-04-06,Email campaigns,4181.85
+2026-04-06,SEO organic,2619.81
+2026-04-06,Influencers,2873.68
+2026-04-13,Email flows,5655.26
+2026-04-13,Email campaigns,3535.9
+2026-04-13,SEO organic,2081.44
+2026-04-13,Influencers,3074.16
+2026-04-20,Email flows,7160.42
+2026-04-20,Email campaigns,4901.39
+2026-04-20,SEO organic,2587.31
+2026-04-20,Influencers,3420.46
+2026-04-27,Email flows,7629.8
+2026-04-27,Email campaigns,4042.62
+2026-04-27,SEO organic,2885.78
+2026-04-27,Influencers,3578.3
+2026-05-04,Email flows,6005.87
+2026-05-04,Email campaigns,3274.11
+2026-05-04,SEO organic,2379.83
+2026-05-04,Influencers,3193.15
+2026-05-11,Email flows,7676.44
+2026-05-11,Email campaigns,4117.66
+2026-05-11,SEO organic,2543.29
+2026-05-11,Influencers,3130.77
+2026-05-18,Email flows,8943.86
+2026-05-18,Email campaigns,3787.74
+2026-05-18,SEO organic,2718.19
+2026-05-18,Influencers,4038.71
+2026-05-25,Email flows,7029.44
+2026-05-25,Email campaigns,4359.32
+2026-05-25,SEO organic,3124.11
+2026-05-25,Influencers,4095.79
+2026-06-01,Email flows,7321.84
+2026-06-01,Email campaigns,3210.63
+2026-06-01,SEO organic,2491.97
+2026-06-01,Influencers,3302.26
+2026-06-08,Email flows,6911.23
+2026-06-08,Email campaigns,3847.29
+2026-06-08,SEO organic,2677.19
+2026-06-08,Influencers,3260.49
+2026-06-15,Email flows,8030.29
+2026-06-15,Email campaigns,4303.37
+2026-06-15,SEO organic,3099.37
+2026-06-15,Influencers,3738.53
+2026-06-22,Email flows,7608.97
+2026-06-22,Email campaigns,3503.05
+2026-06-22,SEO organic,2161.14
+2026-06-22,Influencers,2618.69
+2026-06-29,Email flows,6334.43
+2026-06-29,Email campaigns,4195.6
+2026-06-29,SEO organic,2305.31
+2026-06-29,Influencers,3369.36
+2026-07-06,Email flows,6971.26
+2026-07-06,Email campaigns,4251.13
+2026-07-06,SEO organic,3126.53
+2026-07-06,Influencers,3774.7
+2026-07-13,Email flows,7010.54
+2026-07-13,Email campaigns,3765.76
+2026-07-13,SEO organic,2739.51
+2026-07-13,Influencers,3179.77
+2026-07-20,Email flows,6083.65
+2026-07-20,Email campaigns,3657.41
+2026-07-20,SEO organic,2152.37
+2026-07-20,Influencers,2579.11
+2026-07-27,Email flows,6983.83
+2026-07-27,Email campaigns,3879.24
+2026-07-27,SEO organic,2731.4
+2026-07-27,Influencers,3575.39
+2026-08-03,Email flows,8906.47
+2026-08-03,Email campaigns,4028.7
+2026-08-03,SEO organic,3028.02
+2026-08-03,Influencers,3374.57
+2026-08-10,Email flows,7994.52
+2026-08-10,Email campaigns,4901.05
+2026-08-10,SEO organic,3144.54
+2026-08-10,Influencers,4534.71
+2026-08-17,Email flows,8264.43
+2026-08-17,Email campaigns,4904.32
+2026-08-17,SEO organic,3011.43
+2026-08-17,Influencers,4057.11
+2026-08-24,Email flows,8333.77
+2026-08-24,Email campaigns,4364.71
+2026-08-24,SEO organic,2930.21
+2026-08-24,Influencers,3272.22
+2026-08-31,Email flows,7014.42
+2026-08-31,Email campaigns,4291.11
+2026-08-31,SEO organic,2550.53
+2026-08-31,Influencers,3093.48
+2026-09-07,Email flows,6997.94
+2026-09-07,Email campaigns,4837.98
+2026-09-07,SEO organic,2606.68
+2026-09-07,Influencers,3747.21
+2026-09-14,Email flows,7909.5
+2026-09-14,Email campaigns,5230.4
+2026-09-14,SEO organic,2958.95
+2026-09-14,Influencers,3318.91
+2026-09-21,Email flows,6596.93
+2026-09-21,Email campaigns,3777.79
+2026-09-21,SEO organic,2888.18
+2026-09-21,Influencers,3329.58
+2026-09-28,Email flows,8351.49
+2026-09-28,Email campaigns,5493.61
+2026-09-28,SEO organic,3054.41
+2026-09-28,Influencers,3480.53
+2026-10-05,Email flows,8923.78
+2026-10-05,Email campaigns,4379.94
+2026-10-05,SEO organic,2952.82
+2026-10-05,Influencers,4073.45
+2026-10-12,Email flows,9213.77
+2026-10-12,Email campaigns,4842.55
+2026-10-12,SEO organic,3065.6
+2026-10-12,Influencers,3640.56
+2026-10-19,Email flows,8274.22
+2026-10-19,Email campaigns,5378.1
+2026-10-19,SEO organic,3489.57
+2026-10-19,Influencers,3648.0
+2026-10-26,Email flows,9576.34
+2026-10-26,Email campaigns,5171.85
+2026-10-26,SEO organic,2994.03
+2026-10-26,Influencers,4006.73
+2026-11-02,Email flows,10442.04
+2026-11-02,Email campaigns,7007.29
+2026-11-02,SEO organic,3852.29
+2026-11-02,Influencers,5414.92
+2026-11-09,Email flows,12219.18
+2026-11-09,Email campaigns,5706.57
+2026-11-09,SEO organic,4230.38
+2026-11-09,Influencers,4581.73
+2026-11-16,Email flows,13169.78
+2026-11-16,Email campaigns,15599.11
+2026-11-16,SEO organic,4525.21
+2026-11-16,Influencers,5095.87
+2026-11-23,Email flows,11867.91
+2026-11-23,Email campaigns,13115.95
+2026-11-23,SEO organic,5555.43
+2026-11-23,Influencers,5601.36

@@ -10,6 +10,17 @@ Data Analyst with a background in financial analysis. I build Power BI dashboard
 
 ## Projects
 
+### [Weekly Pulse — executive dashboard for the CEO and department heads](07-weekly-pulse-dashboard/)
+**Real work project, rebuilt on synthetic data**
+
+The company's weekly CEO report rebuilt as a bento-grid executive dashboard: one week vs. the same ISO week last year and the plan, channel tiles with sparklines, a DAX-written headline, a next-week forecast, and paid-media attribution (platform vs. pixel ROAS).
+
+`executive reporting` `ISO-week comparisons` `as-of week slicer` `forecast vs plan` `dynamic text` `bento layout`
+
+[![Weekly Pulse dashboard](07-weekly-pulse-dashboard/images/01_weekly_pulse.png)](07-weekly-pulse-dashboard/)
+
+---
+
 ### [Delivery SLA Dashboard — parcel tracking vs delivery norms](06-delivery-sla-dashboard/)
 **Real work project, rebuilt on synthetic data**
 
