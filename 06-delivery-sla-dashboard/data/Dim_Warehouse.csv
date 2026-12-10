@@ -1,0 +1,5 @@
+Warehouse,OriginState,PickupScan,WarehouseSort
+Main warehouse (FL),FL,Yes,1
+Returns hub (FL),FL,No,2
+East 3PL (NJ),NJ,No,3
+West 3PL (CA),CA,No,4

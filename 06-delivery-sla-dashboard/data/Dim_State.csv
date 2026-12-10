@@ -1,0 +1,52 @@
+State,StateName,Region,TileCol,TileRow
+AK,Alaska,West,0,0
+ME,Maine,Northeast,11,0
+VT,Vermont,Northeast,10,1
+NH,New Hampshire,Northeast,11,1
+WA,Washington,West,1,2
+ID,Idaho,West,2,2
+MT,Montana,West,3,2
+ND,North Dakota,Midwest,4,2
+MN,Minnesota,Midwest,5,2
+IL,Illinois,Midwest,6,2
+WI,Wisconsin,Midwest,7,2
+MI,Michigan,Midwest,8,2
+NY,New York,Northeast,9,2
+RI,Rhode Island,Northeast,10,2
+MA,Massachusetts,Northeast,11,2
+OR,Oregon,West,1,3
+NV,Nevada,West,2,3
+WY,Wyoming,West,3,3
+SD,South Dakota,Midwest,4,3
+IA,Iowa,Midwest,5,3
+IN,Indiana,Midwest,6,3
+OH,Ohio,Midwest,7,3
+PA,Pennsylvania,Northeast,8,3
+NJ,New Jersey,Northeast,9,3
+CT,Connecticut,Northeast,10,3
+CA,California,West,1,4
+UT,Utah,West,2,4
+CO,Colorado,West,3,4
+NE,Nebraska,Midwest,4,4
+MO,Missouri,Midwest,5,4
+KY,Kentucky,South,6,4
+WV,West Virginia,South,7,4
+VA,Virginia,South,8,4
+MD,Maryland,South,9,4
+DE,Delaware,South,10,4
+AZ,Arizona,West,2,5
+NM,New Mexico,West,3,5
+KS,Kansas,Midwest,4,5
+AR,Arkansas,South,5,5
+TN,Tennessee,South,6,5
+NC,North Carolina,South,7,5
+SC,South Carolina,South,8,5
+DC,District of Columbia,South,9,5
+OK,Oklahoma,South,4,6
+LA,Louisiana,South,5,6
+MS,Mississippi,South,6,6
+AL,Alabama,South,7,6
+GA,Georgia,South,8,6
+HI,Hawaii,West,0,7
+TX,Texas,South,4,7
+FL,Florida,South,9,7

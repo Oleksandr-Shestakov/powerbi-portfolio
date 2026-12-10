@@ -10,6 +10,17 @@ Data Analyst with a background in financial analysis. I build Power BI dashboard
 
 ## Projects
 
+### [Delivery SLA Dashboard — parcel tracking vs delivery norms](06-delivery-sla-dashboard/)
+**Real work project, rebuilt on synthetic data**
+
+A one-row-per-parcel tracking table turned into a delivery scorecard: on-time share against state-level norms in business days, an estimated pickup time where scans are missing, a tile grid map of US states built from a matrix, and a drill-down list of late parcels.
+
+`logistics analytics` `business-day calculations` `calculated columns` `tile grid map` `traffic-light KPIs`
+
+[![Delivery SLA dashboard](06-delivery-sla-dashboard/images/01_delivery_sla_scorecard.png)](06-delivery-sla-dashboard/)
+
+---
+
 ### [Inventory Health Dashboard — stock, availability and frozen stock](05-inventory-dashboard/)
 **Real work project, rebuilt on synthetic data**
 
