@@ -10,6 +10,17 @@ Data Analyst with a background in financial analysis. I build Power BI dashboard
 
 ## Projects
 
+### [Financial Performance Dashboard — P&L, budget and channel profitability](04-financial-dashboard/)
+**Real work project, rebuilt on synthetic data**
+
+A four-page financial report built on a general ledger: income statement vs. last year and budget, a bridge from net revenue to operating profit, channel P&L with allocated company-wide costs, and an operating-expenses deep dive.
+
+`P&L structure table` `budget vs actual` `cost allocation` `dynamic format strings`
+
+[![Financial dashboard](04-financial-dashboard/images/01_overview.png)](04-financial-dashboard/)
+
+---
+
 ### [Sales & Returns Executive Dashboard — multi-channel e-commerce](03-sales-returns-dashboard/)
 **Real work project, rebuilt on synthetic data**
 

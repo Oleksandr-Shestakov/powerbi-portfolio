@@ -1,0 +1,29 @@
+LineNr,LineID,Description,Level1,Level2,Level1Sort,Type
+1,REV,Net Revenue,Net Revenue,Net Revenue,1,H
+2,REV-S,     Sales,Net Revenue,Sales,1,D
+3,REV-R,     Sales Returns,Net Revenue,Sales Returns,1,D
+4,COGS,Cost of Goods Sold,Cost of Goods Sold,Cost of Goods Sold,2,H
+5,COGS-C,     COGS,Cost of Goods Sold,COGS,2,D
+6,COGS-R,     COGS Returns,Cost of Goods Sold,COGS Returns,2,D
+7,GP,Gross Profit,Gross Profit,Gross Profit,3,H
+8,GM,"Gross Margin, %","Gross Margin, %","Gross Margin, %",4,P
+9,FEES,Marketplace Fees,Marketplace Fees,Marketplace Fees,5,H
+10,FEES-0,     Amazon US Fees,Marketplace Fees,Amazon US Fees,5,D
+11,FEES-1,     Shopify US Fees,Marketplace Fees,Shopify US Fees,5,D
+12,FEES-2,     Wayfair US Fees,Marketplace Fees,Wayfair US Fees,5,D
+13,FEES-3,     Amazon CA Fees,Marketplace Fees,Amazon CA Fees,5,D
+14,FEES-4,     Shopify CA Fees,Marketplace Fees,Shopify CA Fees,5,D
+15,CP,Contribution after Fees,Contribution after Fees,Contribution after Fees,6,H
+16,CM,"Contribution Margin, %","Contribution Margin, %","Contribution Margin, %",7,P
+17,OPEX,Operating Expenses,Operating Expenses,Operating Expenses,8,H
+18,OPEX-0,     Advertising,Operating Expenses,Advertising,8,D
+19,OPEX-1,     Payroll & Contractors,Operating Expenses,Payroll & Contractors,8,D
+20,OPEX-2,     Warehouse,Operating Expenses,Warehouse,8,D
+21,OPEX-3,     Shipping & Packaging,Operating Expenses,Shipping & Packaging,8,D
+22,OPEX-4,     Inbound Freight & Duties,Operating Expenses,Inbound Freight & Duties,8,D
+23,OPEX-5,     Software & Services,Operating Expenses,Software & Services,8,D
+24,OPEX-6,     Admin Expenses,Operating Expenses,Admin Expenses,8,D
+25,OPEX-7,     Bank Fees,Operating Expenses,Bank Fees,8,D
+26,OPEX-8,     Accounting & Tax,Operating Expenses,Accounting & Tax,8,D
+27,OP,Operating Profit,Operating Profit,Operating Profit,9,H
+28,OM,"Operating Margin, %","Operating Margin, %","Operating Margin, %",10,P

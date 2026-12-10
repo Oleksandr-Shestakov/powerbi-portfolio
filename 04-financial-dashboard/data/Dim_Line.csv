@@ -1,0 +1,19 @@
+Line,Group,LineSort,GroupSort
+Sales,Income,1,1
+Sales Returns,Income,2,1
+COGS,Cost of Goods Sold,3,2
+COGS Returns,Cost of Goods Sold,4,2
+Amazon US Fees,Marketplace Fees,5,3
+Shopify US Fees,Marketplace Fees,6,3
+Wayfair US Fees,Marketplace Fees,7,3
+Amazon CA Fees,Marketplace Fees,8,3
+Shopify CA Fees,Marketplace Fees,9,3
+Advertising,Operating Expenses,10,4
+Payroll & Contractors,Operating Expenses,11,4
+Warehouse,Operating Expenses,12,4
+Shipping & Packaging,Operating Expenses,13,4
+Inbound Freight & Duties,Operating Expenses,14,4
+Software & Services,Operating Expenses,15,4
+Admin Expenses,Operating Expenses,16,4
+Bank Fees,Operating Expenses,17,4
+Accounting & Tax,Operating Expenses,18,4

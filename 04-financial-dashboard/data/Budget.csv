@@ -1,0 +1,898 @@
+Date,Group,Line,Channel,Amount
+2025-01-01,Operating Expenses,Accounting & Tax,Company-wide,-2137.86
+2025-01-01,Operating Expenses,Admin Expenses,Company-wide,-3112.04
+2025-01-01,Operating Expenses,Advertising,Amazon CA,-3450.11
+2025-01-01,Operating Expenses,Advertising,Amazon US,-23608.22
+2025-01-01,Operating Expenses,Advertising,Shopify CA,-6153.64
+2025-01-01,Operating Expenses,Advertising,Shopify US,-50978.67
+2025-01-01,Operating Expenses,Advertising,Wayfair US,-754.86
+2025-01-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-5602.91
+2025-01-01,Marketplace Fees,Amazon US Fees,Amazon US,-49641.52
+2025-01-01,Operating Expenses,Bank Fees,Company-wide,-1435.45
+2025-01-01,Cost of Goods Sold,COGS,Amazon CA,-7478.32
+2025-01-01,Cost of Goods Sold,COGS,Amazon US,-78584.53
+2025-01-01,Cost of Goods Sold,COGS,Shopify CA,-8827.54
+2025-01-01,Cost of Goods Sold,COGS,Shopify US,-81971.29
+2025-01-01,Cost of Goods Sold,COGS,Wayfair US,-13139.49
+2025-01-01,Cost of Goods Sold,COGS Returns,Amazon CA,1372.12
+2025-01-01,Cost of Goods Sold,COGS Returns,Amazon US,8148.87
+2025-01-01,Cost of Goods Sold,COGS Returns,Shopify CA,833.54
+2025-01-01,Cost of Goods Sold,COGS Returns,Shopify US,5938.15
+2025-01-01,Cost of Goods Sold,COGS Returns,Wayfair US,768.87
+2025-01-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-12303.37
+2025-01-01,Operating Expenses,Payroll & Contractors,Company-wide,-52512.09
+2025-01-01,Income,Sales,Amazon CA,23955.85
+2025-01-01,Income,Sales,Amazon US,239671.3
+2025-01-01,Income,Sales,Shopify CA,28114.32
+2025-01-01,Income,Sales,Shopify US,273091.87
+2025-01-01,Income,Sales,Wayfair US,27564.61
+2025-01-01,Income,Sales Returns,Amazon CA,-10122.73
+2025-01-01,Income,Sales Returns,Amazon US,-60525.71
+2025-01-01,Income,Sales Returns,Shopify CA,-4929.58
+2025-01-01,Income,Sales Returns,Shopify US,-35087.35
+2025-01-01,Income,Sales Returns,Wayfair US,-3493.67
+2025-01-01,Operating Expenses,Shipping & Packaging,Company-wide,-3323.25
+2025-01-01,Operating Expenses,Shipping & Packaging,Shopify US,-24088.53
+2025-01-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-1065.74
+2025-01-01,Marketplace Fees,Shopify US Fees,Shopify US,-8685.49
+2025-01-01,Operating Expenses,Software & Services,Company-wide,-12045.0
+2025-01-01,Operating Expenses,Warehouse,Company-wide,-18096.52
+2025-01-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1118.8
+2025-02-01,Operating Expenses,Accounting & Tax,Company-wide,-2078.71
+2025-02-01,Operating Expenses,Admin Expenses,Company-wide,-3236.93
+2025-02-01,Operating Expenses,Advertising,Amazon CA,-2138.42
+2025-02-01,Operating Expenses,Advertising,Amazon US,-20104.23
+2025-02-01,Operating Expenses,Advertising,Shopify CA,-5698.13
+2025-02-01,Operating Expenses,Advertising,Shopify US,-38449.77
+2025-02-01,Operating Expenses,Advertising,Wayfair US,-747.18
+2025-02-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-4090.84
+2025-02-01,Marketplace Fees,Amazon US Fees,Amazon US,-43406.67
+2025-02-01,Operating Expenses,Bank Fees,Company-wide,-1468.81
+2025-02-01,Cost of Goods Sold,COGS,Amazon CA,-5608.56
+2025-02-01,Cost of Goods Sold,COGS,Amazon US,-69054.32
+2025-02-01,Cost of Goods Sold,COGS,Shopify CA,-8698.22
+2025-02-01,Cost of Goods Sold,COGS,Shopify US,-73270.89
+2025-02-01,Cost of Goods Sold,COGS,Wayfair US,-12286.61
+2025-02-01,Cost of Goods Sold,COGS Returns,Amazon CA,1065.72
+2025-02-01,Cost of Goods Sold,COGS Returns,Amazon US,6870.6
+2025-02-01,Cost of Goods Sold,COGS Returns,Shopify CA,752.89
+2025-02-01,Cost of Goods Sold,COGS Returns,Shopify US,4205.05
+2025-02-01,Cost of Goods Sold,COGS Returns,Wayfair US,783.57
+2025-02-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-10518.92
+2025-02-01,Operating Expenses,Payroll & Contractors,Company-wide,-52508.33
+2025-02-01,Income,Sales,Amazon CA,18203.0
+2025-02-01,Income,Sales,Amazon US,215002.97
+2025-02-01,Income,Sales,Shopify CA,28217.28
+2025-02-01,Income,Sales,Shopify US,233511.45
+2025-02-01,Income,Sales,Wayfair US,25475.02
+2025-02-01,Income,Sales Returns,Amazon CA,-8097.14
+2025-02-01,Income,Sales Returns,Amazon US,-49546.65
+2025-02-01,Income,Sales Returns,Shopify CA,-4674.81
+2025-02-01,Income,Sales Returns,Shopify US,-24840.67
+2025-02-01,Income,Sales Returns,Wayfair US,-3445.49
+2025-02-01,Operating Expenses,Shipping & Packaging,Company-wide,-2892.11
+2025-02-01,Operating Expenses,Shipping & Packaging,Shopify US,-21258.43
+2025-02-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-1012.64
+2025-02-01,Marketplace Fees,Shopify US Fees,Shopify US,-7449.33
+2025-02-01,Operating Expenses,Software & Services,Company-wide,-12131.26
+2025-02-01,Operating Expenses,Warehouse,Company-wide,-16375.84
+2025-02-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1091.4
+2025-03-01,Operating Expenses,Accounting & Tax,Company-wide,-1950.84
+2025-03-01,Operating Expenses,Admin Expenses,Company-wide,-3287.6
+2025-03-01,Operating Expenses,Advertising,Amazon CA,-3211.65
+2025-03-01,Operating Expenses,Advertising,Amazon US,-25790.65
+2025-03-01,Operating Expenses,Advertising,Shopify CA,-7190.6
+2025-03-01,Operating Expenses,Advertising,Shopify US,-46897.33
+2025-03-01,Operating Expenses,Advertising,Wayfair US,-947.74
+2025-03-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-6164.32
+2025-03-01,Marketplace Fees,Amazon US Fees,Amazon US,-52788.59
+2025-03-01,Operating Expenses,Bank Fees,Company-wide,-1453.22
+2025-03-01,Cost of Goods Sold,COGS,Amazon CA,-8501.03
+2025-03-01,Cost of Goods Sold,COGS,Amazon US,-81129.24
+2025-03-01,Cost of Goods Sold,COGS,Shopify CA,-11244.25
+2025-03-01,Cost of Goods Sold,COGS,Shopify US,-82950.73
+2025-03-01,Cost of Goods Sold,COGS,Wayfair US,-14844.16
+2025-03-01,Cost of Goods Sold,COGS Returns,Amazon CA,1371.59
+2025-03-01,Cost of Goods Sold,COGS Returns,Amazon US,6916.62
+2025-03-01,Cost of Goods Sold,COGS Returns,Shopify CA,850.59
+2025-03-01,Cost of Goods Sold,COGS Returns,Shopify US,4266.01
+2025-03-01,Cost of Goods Sold,COGS Returns,Wayfair US,538.29
+2025-03-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-13106.99
+2025-03-01,Operating Expenses,Payroll & Contractors,Company-wide,-50258.98
+2025-03-01,Income,Sales,Amazon CA,27144.1
+2025-03-01,Income,Sales,Amazon US,249125.67
+2025-03-01,Income,Sales,Shopify CA,36144.95
+2025-03-01,Income,Sales,Shopify US,264671.95
+2025-03-01,Income,Sales,Wayfair US,28602.63
+2025-03-01,Income,Sales Returns,Amazon CA,-9582.76
+2025-03-01,Income,Sales Returns,Amazon US,-48787.46
+2025-03-01,Income,Sales Returns,Shopify CA,-5085.66
+2025-03-01,Income,Sales Returns,Shopify US,-25292.77
+2025-03-01,Income,Sales Returns,Wayfair US,-2298.18
+2025-03-01,Operating Expenses,Shipping & Packaging,Company-wide,-3423.09
+2025-03-01,Operating Expenses,Shipping & Packaging,Shopify US,-22120.0
+2025-03-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-1426.6
+2025-03-01,Marketplace Fees,Shopify US Fees,Shopify US,-8947.84
+2025-03-01,Operating Expenses,Software & Services,Company-wide,-11891.25
+2025-03-01,Operating Expenses,Warehouse,Company-wide,-18909.34
+2025-03-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1307.65
+2025-04-01,Operating Expenses,Accounting & Tax,Company-wide,-2169.63
+2025-04-01,Operating Expenses,Admin Expenses,Company-wide,-3202.1
+2025-04-01,Operating Expenses,Advertising,Amazon CA,-3210.2
+2025-04-01,Operating Expenses,Advertising,Amazon US,-22755.8
+2025-04-01,Operating Expenses,Advertising,Shopify CA,-4843.39
+2025-04-01,Operating Expenses,Advertising,Shopify US,-43158.59
+2025-04-01,Operating Expenses,Advertising,Wayfair US,-996.79
+2025-04-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-5228.78
+2025-04-01,Marketplace Fees,Amazon US Fees,Amazon US,-47984.51
+2025-04-01,Operating Expenses,Bank Fees,Company-wide,-1451.82
+2025-04-01,Cost of Goods Sold,COGS,Amazon CA,-7210.86
+2025-04-01,Cost of Goods Sold,COGS,Amazon US,-70653.88
+2025-04-01,Cost of Goods Sold,COGS,Shopify CA,-7319.74
+2025-04-01,Cost of Goods Sold,COGS,Shopify US,-77077.6
+2025-04-01,Cost of Goods Sold,COGS,Wayfair US,-14876.44
+2025-04-01,Cost of Goods Sold,COGS Returns,Amazon CA,1064.47
+2025-04-01,Cost of Goods Sold,COGS Returns,Amazon US,6604.86
+2025-04-01,Cost of Goods Sold,COGS Returns,Shopify CA,925.97
+2025-04-01,Cost of Goods Sold,COGS Returns,Shopify US,3863.32
+2025-04-01,Cost of Goods Sold,COGS Returns,Wayfair US,882.12
+2025-04-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-10464.76
+2025-04-01,Operating Expenses,Payroll & Contractors,Company-wide,-52609.02
+2025-04-01,Income,Sales,Amazon CA,23337.23
+2025-04-01,Income,Sales,Amazon US,218125.03
+2025-04-01,Income,Sales,Shopify CA,24243.42
+2025-04-01,Income,Sales,Shopify US,257387.3
+2025-04-01,Income,Sales,Wayfair US,29543.19
+2025-04-01,Income,Sales Returns,Amazon CA,-7596.07
+2025-04-01,Income,Sales Returns,Amazon US,-48342.64
+2025-04-01,Income,Sales Returns,Shopify CA,-5430.25
+2025-04-01,Income,Sales Returns,Shopify US,-22252.6
+2025-04-01,Income,Sales Returns,Wayfair US,-4044.71
+2025-04-01,Operating Expenses,Shipping & Packaging,Company-wide,-3255.08
+2025-04-01,Operating Expenses,Shipping & Packaging,Shopify US,-20032.37
+2025-04-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-884.9
+2025-04-01,Marketplace Fees,Shopify US Fees,Shopify US,-8408.49
+2025-04-01,Operating Expenses,Software & Services,Company-wide,-11822.25
+2025-04-01,Operating Expenses,Warehouse,Company-wide,-17230.38
+2025-04-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1359.42
+2025-05-01,Operating Expenses,Accounting & Tax,Company-wide,-2004.16
+2025-05-01,Operating Expenses,Admin Expenses,Company-wide,-3348.18
+2025-05-01,Operating Expenses,Advertising,Amazon CA,-2642.19
+2025-05-01,Operating Expenses,Advertising,Amazon US,-21267.7
+2025-05-01,Operating Expenses,Advertising,Shopify CA,-5882.15
+2025-05-01,Operating Expenses,Advertising,Shopify US,-42193.27
+2025-05-01,Operating Expenses,Advertising,Wayfair US,-768.83
+2025-05-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-4409.37
+2025-05-01,Marketplace Fees,Amazon US Fees,Amazon US,-45793.03
+2025-05-01,Operating Expenses,Bank Fees,Company-wide,-1536.68
+2025-05-01,Cost of Goods Sold,COGS,Amazon CA,-6028.65
+2025-05-01,Cost of Goods Sold,COGS,Amazon US,-70164.72
+2025-05-01,Cost of Goods Sold,COGS,Shopify CA,-8718.07
+2025-05-01,Cost of Goods Sold,COGS,Shopify US,-80584.48
+2025-05-01,Cost of Goods Sold,COGS,Wayfair US,-13303.75
+2025-05-01,Cost of Goods Sold,COGS Returns,Amazon CA,1152.07
+2025-05-01,Cost of Goods Sold,COGS Returns,Amazon US,6789.43
+2025-05-01,Cost of Goods Sold,COGS Returns,Shopify CA,613.78
+2025-05-01,Cost of Goods Sold,COGS Returns,Shopify US,4178.49
+2025-05-01,Cost of Goods Sold,COGS Returns,Wayfair US,997.74
+2025-05-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-11253.65
+2025-05-01,Operating Expenses,Payroll & Contractors,Company-wide,-52068.74
+2025-05-01,Income,Sales,Amazon CA,19171.31
+2025-05-01,Income,Sales,Amazon US,211510.66
+2025-05-01,Income,Sales,Shopify CA,29398.34
+2025-05-01,Income,Sales,Shopify US,254494.6
+2025-05-01,Income,Sales,Wayfair US,28131.94
+2025-05-01,Income,Sales Returns,Amazon CA,-8514.13
+2025-05-01,Income,Sales Returns,Amazon US,-49338.75
+2025-05-01,Income,Sales Returns,Shopify CA,-3596.03
+2025-05-01,Income,Sales Returns,Shopify US,-25284.95
+2025-05-01,Income,Sales Returns,Wayfair US,-4568.7
+2025-05-01,Operating Expenses,Shipping & Packaging,Company-wide,-3024.96
+2025-05-01,Operating Expenses,Shipping & Packaging,Shopify US,-22649.9
+2025-05-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-1092.5
+2025-05-01,Marketplace Fees,Shopify US Fees,Shopify US,-8154.1
+2025-05-01,Operating Expenses,Software & Services,Company-wide,-12357.03
+2025-05-01,Operating Expenses,Warehouse,Company-wide,-17213.22
+2025-05-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1152.03
+2025-06-01,Operating Expenses,Accounting & Tax,Company-wide,-2077.01
+2025-06-01,Operating Expenses,Admin Expenses,Company-wide,-3278.25
+2025-06-01,Operating Expenses,Advertising,Amazon CA,-2831.32
+2025-06-01,Operating Expenses,Advertising,Amazon US,-21849.33
+2025-06-01,Operating Expenses,Advertising,Shopify CA,-4118.72
+2025-06-01,Operating Expenses,Advertising,Shopify US,-42238.66
+2025-06-01,Operating Expenses,Advertising,Wayfair US,-741.07
+2025-06-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-4611.71
+2025-06-01,Marketplace Fees,Amazon US Fees,Amazon US,-43550.64
+2025-06-01,Operating Expenses,Bank Fees,Company-wide,-1603.73
+2025-06-01,Cost of Goods Sold,COGS,Amazon CA,-6179.06
+2025-06-01,Cost of Goods Sold,COGS,Amazon US,-68362.0
+2025-06-01,Cost of Goods Sold,COGS,Shopify CA,-6478.79
+2025-06-01,Cost of Goods Sold,COGS,Shopify US,-73836.74
+2025-06-01,Cost of Goods Sold,COGS,Wayfair US,-12646.46
+2025-06-01,Cost of Goods Sold,COGS Returns,Amazon CA,891.07
+2025-06-01,Cost of Goods Sold,COGS Returns,Amazon US,6789.63
+2025-06-01,Cost of Goods Sold,COGS Returns,Shopify CA,984.6
+2025-06-01,Cost of Goods Sold,COGS Returns,Shopify US,5318.07
+2025-06-01,Cost of Goods Sold,COGS Returns,Wayfair US,972.32
+2025-06-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-9747.06
+2025-06-01,Operating Expenses,Payroll & Contractors,Company-wide,-54455.87
+2025-06-01,Income,Sales,Amazon CA,21168.33
+2025-06-01,Income,Sales,Amazon US,205318.26
+2025-06-01,Income,Sales,Shopify CA,20792.47
+2025-06-01,Income,Sales,Shopify US,248675.07
+2025-06-01,Income,Sales,Wayfair US,25075.75
+2025-06-01,Income,Sales Returns,Amazon CA,-6095.84
+2025-06-01,Income,Sales Returns,Amazon US,-49986.92
+2025-06-01,Income,Sales Returns,Shopify CA,-5936.4
+2025-06-01,Income,Sales Returns,Shopify US,-32538.52
+2025-06-01,Income,Sales Returns,Wayfair US,-4322.12
+2025-06-01,Operating Expenses,Shipping & Packaging,Company-wide,-2962.0
+2025-06-01,Operating Expenses,Shipping & Packaging,Shopify US,-19338.51
+2025-06-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-805.43
+2025-06-01,Marketplace Fees,Shopify US Fees,Shopify US,-7289.53
+2025-06-01,Operating Expenses,Software & Services,Company-wide,-12266.08
+2025-06-01,Operating Expenses,Warehouse,Company-wide,-16675.77
+2025-06-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1120.41
+2025-07-01,Operating Expenses,Accounting & Tax,Company-wide,-2026.99
+2025-07-01,Operating Expenses,Admin Expenses,Company-wide,-3360.16
+2025-07-01,Operating Expenses,Advertising,Amazon CA,-2308.41
+2025-07-01,Operating Expenses,Advertising,Amazon US,-21298.08
+2025-07-01,Operating Expenses,Advertising,Shopify CA,-4819.39
+2025-07-01,Operating Expenses,Advertising,Shopify US,-42790.41
+2025-07-01,Operating Expenses,Advertising,Wayfair US,-826.73
+2025-07-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-4162.56
+2025-07-01,Marketplace Fees,Amazon US Fees,Amazon US,-47168.57
+2025-07-01,Operating Expenses,Bank Fees,Company-wide,-1495.68
+2025-07-01,Cost of Goods Sold,COGS,Amazon CA,-5505.59
+2025-07-01,Cost of Goods Sold,COGS,Amazon US,-70354.47
+2025-07-01,Cost of Goods Sold,COGS,Shopify CA,-7618.65
+2025-07-01,Cost of Goods Sold,COGS,Shopify US,-74881.18
+2025-07-01,Cost of Goods Sold,COGS,Wayfair US,-13315.36
+2025-07-01,Cost of Goods Sold,COGS Returns,Amazon CA,1106.74
+2025-07-01,Cost of Goods Sold,COGS Returns,Amazon US,5841.04
+2025-07-01,Cost of Goods Sold,COGS Returns,Shopify CA,480.87
+2025-07-01,Cost of Goods Sold,COGS Returns,Shopify US,4024.22
+2025-07-01,Cost of Goods Sold,COGS Returns,Wayfair US,561.73
+2025-07-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-10278.12
+2025-07-01,Operating Expenses,Payroll & Contractors,Company-wide,-55305.56
+2025-07-01,Income,Sales,Amazon CA,18460.5
+2025-07-01,Income,Sales,Amazon US,215217.34
+2025-07-01,Income,Sales,Shopify CA,23896.74
+2025-07-01,Income,Sales,Shopify US,242408.65
+2025-07-01,Income,Sales,Wayfair US,27358.72
+2025-07-01,Income,Sales Returns,Amazon CA,-8099.18
+2025-07-01,Income,Sales Returns,Amazon US,-41062.72
+2025-07-01,Income,Sales Returns,Shopify CA,-2846.9
+2025-07-01,Income,Sales Returns,Shopify US,-23926.78
+2025-07-01,Income,Sales Returns,Wayfair US,-2480.62
+2025-07-01,Operating Expenses,Shipping & Packaging,Company-wide,-2935.89
+2025-07-01,Operating Expenses,Shipping & Packaging,Shopify US,-19649.49
+2025-07-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-948.0
+2025-07-01,Marketplace Fees,Shopify US Fees,Shopify US,-8019.75
+2025-07-01,Operating Expenses,Software & Services,Company-wide,-12426.01
+2025-07-01,Operating Expenses,Warehouse,Company-wide,-16824.8
+2025-07-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1269.36
+2025-08-01,Operating Expenses,Accounting & Tax,Company-wide,-1954.97
+2025-08-01,Operating Expenses,Admin Expenses,Company-wide,-3237.29
+2025-08-01,Operating Expenses,Advertising,Amazon CA,-2007.73
+2025-08-01,Operating Expenses,Advertising,Amazon US,-27148.68
+2025-08-01,Operating Expenses,Advertising,Shopify CA,-4607.16
+2025-08-01,Operating Expenses,Advertising,Shopify US,-48805.12
+2025-08-01,Operating Expenses,Advertising,Wayfair US,-916.12
+2025-08-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-3535.34
+2025-08-01,Marketplace Fees,Amazon US Fees,Amazon US,-49820.93
+2025-08-01,Operating Expenses,Bank Fees,Company-wide,-1516.5
+2025-08-01,Cost of Goods Sold,COGS,Amazon CA,-4820.6
+2025-08-01,Cost of Goods Sold,COGS,Amazon US,-76492.44
+2025-08-01,Cost of Goods Sold,COGS,Shopify CA,-7243.31
+2025-08-01,Cost of Goods Sold,COGS,Shopify US,-90532.03
+2025-08-01,Cost of Goods Sold,COGS,Wayfair US,-16219.72
+2025-08-01,Cost of Goods Sold,COGS Returns,Amazon CA,925.8
+2025-08-01,Cost of Goods Sold,COGS Returns,Amazon US,7424.06
+2025-08-01,Cost of Goods Sold,COGS Returns,Shopify CA,678.15
+2025-08-01,Cost of Goods Sold,COGS Returns,Shopify US,4766.51
+2025-08-01,Cost of Goods Sold,COGS Returns,Wayfair US,870.42
+2025-08-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-12155.41
+2025-08-01,Operating Expenses,Payroll & Contractors,Company-wide,-53172.86
+2025-08-01,Income,Sales,Amazon CA,15605.87
+2025-08-01,Income,Sales,Amazon US,234033.53
+2025-08-01,Income,Sales,Shopify CA,23436.65
+2025-08-01,Income,Sales,Shopify US,295136.69
+2025-08-01,Income,Sales,Wayfair US,33674.31
+2025-08-01,Income,Sales Returns,Amazon CA,-6624.98
+2025-08-01,Income,Sales Returns,Amazon US,-49998.03
+2025-08-01,Income,Sales Returns,Shopify CA,-4110.04
+2025-08-01,Income,Sales Returns,Shopify US,-27518.34
+2025-08-01,Income,Sales Returns,Wayfair US,-4004.19
+2025-08-01,Operating Expenses,Shipping & Packaging,Company-wide,-3297.96
+2025-08-01,Operating Expenses,Shipping & Packaging,Shopify US,-25379.6
+2025-08-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-854.99
+2025-08-01,Marketplace Fees,Shopify US Fees,Shopify US,-9170.43
+2025-08-01,Operating Expenses,Software & Services,Company-wide,-12568.64
+2025-08-01,Operating Expenses,Warehouse,Company-wide,-19404.38
+2025-08-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1517.28
+2025-09-01,Operating Expenses,Accounting & Tax,Company-wide,-2115.49
+2025-09-01,Operating Expenses,Admin Expenses,Company-wide,-3265.98
+2025-09-01,Operating Expenses,Advertising,Amazon CA,-2266.41
+2025-09-01,Operating Expenses,Advertising,Amazon US,-25171.16
+2025-09-01,Operating Expenses,Advertising,Shopify CA,-4019.69
+2025-09-01,Operating Expenses,Advertising,Shopify US,-43999.48
+2025-09-01,Operating Expenses,Advertising,Wayfair US,-983.81
+2025-09-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-4071.34
+2025-09-01,Marketplace Fees,Amazon US Fees,Amazon US,-47279.93
+2025-09-01,Operating Expenses,Bank Fees,Company-wide,-1580.98
+2025-09-01,Cost of Goods Sold,COGS,Amazon CA,-5527.02
+2025-09-01,Cost of Goods Sold,COGS,Amazon US,-70257.27
+2025-09-01,Cost of Goods Sold,COGS,Shopify CA,-6456.91
+2025-09-01,Cost of Goods Sold,COGS,Shopify US,-84172.28
+2025-09-01,Cost of Goods Sold,COGS,Wayfair US,-16532.57
+2025-09-01,Cost of Goods Sold,COGS Returns,Amazon CA,993.33
+2025-09-01,Cost of Goods Sold,COGS Returns,Amazon US,7606.18
+2025-09-01,Cost of Goods Sold,COGS Returns,Shopify CA,721.89
+2025-09-01,Cost of Goods Sold,COGS Returns,Shopify US,5146.38
+2025-09-01,Cost of Goods Sold,COGS Returns,Wayfair US,924.33
+2025-09-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-11307.03
+2025-09-01,Operating Expenses,Payroll & Contractors,Company-wide,-54112.4
+2025-09-01,Income,Sales,Amazon CA,17475.55
+2025-09-01,Income,Sales,Amazon US,228582.91
+2025-09-01,Income,Sales,Shopify CA,20661.7
+2025-09-01,Income,Sales,Shopify US,285583.62
+2025-09-01,Income,Sales,Wayfair US,33122.67
+2025-09-01,Income,Sales Returns,Amazon CA,-7134.65
+2025-09-01,Income,Sales Returns,Amazon US,-54236.05
+2025-09-01,Income,Sales Returns,Shopify CA,-4156.19
+2025-09-01,Income,Sales Returns,Shopify US,-29069.29
+2025-09-01,Income,Sales Returns,Wayfair US,-4189.27
+2025-09-01,Operating Expenses,Shipping & Packaging,Company-wide,-3383.76
+2025-09-01,Operating Expenses,Shipping & Packaging,Shopify US,-22920.8
+2025-09-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-807.25
+2025-09-01,Marketplace Fees,Shopify US Fees,Shopify US,-8948.77
+2025-09-01,Operating Expenses,Software & Services,Company-wide,-12820.53
+2025-09-01,Operating Expenses,Warehouse,Company-wide,-19072.38
+2025-09-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1468.87
+2025-10-01,Operating Expenses,Accounting & Tax,Company-wide,-2055.45
+2025-10-01,Operating Expenses,Admin Expenses,Company-wide,-3407.78
+2025-10-01,Operating Expenses,Advertising,Amazon CA,-2899.95
+2025-10-01,Operating Expenses,Advertising,Amazon US,-25890.82
+2025-10-01,Operating Expenses,Advertising,Shopify CA,-4904.92
+2025-10-01,Operating Expenses,Advertising,Shopify US,-50630.98
+2025-10-01,Operating Expenses,Advertising,Wayfair US,-1058.0
+2025-10-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-4873.7
+2025-10-01,Marketplace Fees,Amazon US Fees,Amazon US,-51444.97
+2025-10-01,Operating Expenses,Bank Fees,Company-wide,-1517.25
+2025-10-01,Cost of Goods Sold,COGS,Amazon CA,-6497.17
+2025-10-01,Cost of Goods Sold,COGS,Amazon US,-76538.41
+2025-10-01,Cost of Goods Sold,COGS,Shopify CA,-7776.83
+2025-10-01,Cost of Goods Sold,COGS,Shopify US,-95461.13
+2025-10-01,Cost of Goods Sold,COGS,Wayfair US,-18295.77
+2025-10-01,Cost of Goods Sold,COGS Returns,Amazon CA,918.94
+2025-10-01,Cost of Goods Sold,COGS Returns,Amazon US,7073.51
+2025-10-01,Cost of Goods Sold,COGS Returns,Shopify CA,593.08
+2025-10-01,Cost of Goods Sold,COGS Returns,Shopify US,5431.86
+2025-10-01,Cost of Goods Sold,COGS Returns,Wayfair US,1187.71
+2025-10-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-12759.66
+2025-10-01,Operating Expenses,Payroll & Contractors,Company-wide,-52651.87
+2025-10-01,Income,Sales,Amazon CA,20440.88
+2025-10-01,Income,Sales,Amazon US,240276.86
+2025-10-01,Income,Sales,Shopify CA,26062.47
+2025-10-01,Income,Sales,Shopify US,311652.51
+2025-10-01,Income,Sales,Wayfair US,37249.02
+2025-10-01,Income,Sales Returns,Amazon CA,-6697.74
+2025-10-01,Income,Sales Returns,Amazon US,-49773.8
+2025-10-01,Income,Sales Returns,Shopify CA,-3274.58
+2025-10-01,Income,Sales Returns,Shopify US,-31802.05
+2025-10-01,Income,Sales Returns,Wayfair US,-5573.26
+2025-10-01,Operating Expenses,Shipping & Packaging,Company-wide,-3667.47
+2025-10-01,Operating Expenses,Shipping & Packaging,Shopify US,-26670.97
+2025-10-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-1007.69
+2025-10-01,Marketplace Fees,Shopify US Fees,Shopify US,-10245.87
+2025-10-01,Operating Expenses,Software & Services,Company-wide,-12841.19
+2025-10-01,Operating Expenses,Warehouse,Company-wide,-20385.78
+2025-10-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1537.47
+2025-11-01,Operating Expenses,Accounting & Tax,Company-wide,-2114.45
+2025-11-01,Operating Expenses,Admin Expenses,Company-wide,-3354.57
+2025-11-01,Operating Expenses,Advertising,Amazon CA,-3864.95
+2025-11-01,Operating Expenses,Advertising,Amazon US,-40897.78
+2025-11-01,Operating Expenses,Advertising,Shopify CA,-9226.1
+2025-11-01,Operating Expenses,Advertising,Shopify US,-81911.98
+2025-11-01,Operating Expenses,Advertising,Wayfair US,-2410.01
+2025-11-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-5883.37
+2025-11-01,Marketplace Fees,Amazon US Fees,Amazon US,-62954.6
+2025-11-01,Operating Expenses,Bank Fees,Company-wide,-1598.63
+2025-11-01,Cost of Goods Sold,COGS,Amazon CA,-7327.98
+2025-11-01,Cost of Goods Sold,COGS,Amazon US,-93776.82
+2025-11-01,Cost of Goods Sold,COGS,Shopify CA,-10402.08
+2025-11-01,Cost of Goods Sold,COGS,Shopify US,-128369.17
+2025-11-01,Cost of Goods Sold,COGS,Wayfair US,-29087.47
+2025-11-01,Cost of Goods Sold,COGS Returns,Amazon CA,1289.73
+2025-11-01,Cost of Goods Sold,COGS Returns,Amazon US,6994.33
+2025-11-01,Cost of Goods Sold,COGS Returns,Shopify CA,622.73
+2025-11-01,Cost of Goods Sold,COGS Returns,Shopify US,4444.26
+2025-11-01,Cost of Goods Sold,COGS Returns,Wayfair US,885.19
+2025-11-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-16898.41
+2025-11-01,Operating Expenses,Payroll & Contractors,Company-wide,-54642.36
+2025-11-01,Income,Sales,Amazon CA,22986.47
+2025-11-01,Income,Sales,Amazon US,296607.61
+2025-11-01,Income,Sales,Shopify CA,34256.45
+2025-11-01,Income,Sales,Shopify US,401460.17
+2025-11-01,Income,Sales,Wayfair US,60184.76
+2025-11-01,Income,Sales Returns,Amazon CA,-9204.0
+2025-11-01,Income,Sales Returns,Amazon US,-52892.25
+2025-11-01,Income,Sales Returns,Shopify CA,-3781.95
+2025-11-01,Income,Sales Returns,Shopify US,-26255.41
+2025-11-01,Income,Sales Returns,Wayfair US,-3914.18
+2025-11-01,Operating Expenses,Shipping & Packaging,Company-wide,-4841.01
+2025-11-01,Operating Expenses,Shipping & Packaging,Shopify US,-34691.4
+2025-11-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-1333.02
+2025-11-01,Marketplace Fees,Shopify US Fees,Shopify US,-12893.58
+2025-11-01,Operating Expenses,Software & Services,Company-wide,-13086.07
+2025-11-01,Operating Expenses,Warehouse,Company-wide,-24909.29
+2025-11-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-2538.46
+2025-12-01,Operating Expenses,Accounting & Tax,Company-wide,-2040.61
+2025-12-01,Operating Expenses,Admin Expenses,Company-wide,-3316.97
+2025-12-01,Operating Expenses,Advertising,Amazon CA,-3627.07
+2025-12-01,Operating Expenses,Advertising,Amazon US,-34871.93
+2025-12-01,Operating Expenses,Advertising,Shopify CA,-7388.62
+2025-12-01,Operating Expenses,Advertising,Shopify US,-77649.24
+2025-12-01,Operating Expenses,Advertising,Wayfair US,-1739.24
+2025-12-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-4839.46
+2025-12-01,Marketplace Fees,Amazon US Fees,Amazon US,-50545.96
+2025-12-01,Operating Expenses,Bank Fees,Company-wide,-1498.2
+2025-12-01,Cost of Goods Sold,COGS,Amazon CA,-6526.56
+2025-12-01,Cost of Goods Sold,COGS,Amazon US,-83090.75
+2025-12-01,Cost of Goods Sold,COGS,Shopify CA,-9123.12
+2025-12-01,Cost of Goods Sold,COGS,Shopify US,-111171.22
+2025-12-01,Cost of Goods Sold,COGS,Wayfair US,-21003.35
+2025-12-01,Cost of Goods Sold,COGS Returns,Amazon CA,989.19
+2025-12-01,Cost of Goods Sold,COGS Returns,Amazon US,9352.07
+2025-12-01,Cost of Goods Sold,COGS Returns,Shopify CA,749.22
+2025-12-01,Cost of Goods Sold,COGS Returns,Shopify US,6858.14
+2025-12-01,Cost of Goods Sold,COGS Returns,Wayfair US,1060.91
+2025-12-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-13648.75
+2025-12-01,Operating Expenses,Payroll & Contractors,Company-wide,-55678.4
+2025-12-01,Income,Sales,Amazon CA,20371.76
+2025-12-01,Income,Sales,Amazon US,245910.81
+2025-12-01,Income,Sales,Shopify CA,29718.83
+2025-12-01,Income,Sales,Shopify US,358392.79
+2025-12-01,Income,Sales,Wayfair US,42539.51
+2025-12-01,Income,Sales Returns,Amazon CA,-6590.71
+2025-12-01,Income,Sales Returns,Amazon US,-68730.29
+2025-12-01,Income,Sales Returns,Shopify CA,-4243.05
+2025-12-01,Income,Sales Returns,Shopify US,-38821.88
+2025-12-01,Income,Sales Returns,Wayfair US,-4544.73
+2025-12-01,Operating Expenses,Shipping & Packaging,Company-wide,-4044.68
+2025-12-01,Operating Expenses,Shipping & Packaging,Shopify US,-29131.8
+2025-12-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-1067.84
+2025-12-01,Marketplace Fees,Shopify US Fees,Shopify US,-11447.79
+2025-12-01,Operating Expenses,Software & Services,Company-wide,-12993.01
+2025-12-01,Operating Expenses,Warehouse,Company-wide,-23238.03
+2025-12-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1895.75
+2026-01-01,Operating Expenses,Accounting & Tax,Company-wide,-2087.6
+2026-01-01,Operating Expenses,Admin Expenses,Company-wide,-3232.68
+2026-01-01,Operating Expenses,Advertising,Amazon CA,-2490.29
+2026-01-01,Operating Expenses,Advertising,Amazon US,-23628.39
+2026-01-01,Operating Expenses,Advertising,Shopify CA,-3476.84
+2026-01-01,Operating Expenses,Advertising,Shopify US,-50293.97
+2026-01-01,Operating Expenses,Advertising,Wayfair US,-1094.07
+2026-01-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-4349.67
+2026-01-01,Marketplace Fees,Amazon US Fees,Amazon US,-48481.74
+2026-01-01,Operating Expenses,Bank Fees,Company-wide,-1591.75
+2026-01-01,Cost of Goods Sold,COGS,Amazon CA,-5873.51
+2026-01-01,Cost of Goods Sold,COGS,Amazon US,-74526.15
+2026-01-01,Cost of Goods Sold,COGS,Shopify CA,-5217.49
+2026-01-01,Cost of Goods Sold,COGS,Shopify US,-88675.51
+2026-01-01,Cost of Goods Sold,COGS,Wayfair US,-19203.02
+2026-01-01,Cost of Goods Sold,COGS Returns,Amazon CA,1270.18
+2026-01-01,Cost of Goods Sold,COGS Returns,Amazon US,8812.72
+2026-01-01,Cost of Goods Sold,COGS Returns,Shopify CA,589.53
+2026-01-01,Cost of Goods Sold,COGS Returns,Shopify US,5558.5
+2026-01-01,Cost of Goods Sold,COGS Returns,Wayfair US,1314.38
+2026-01-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-11288.11
+2026-01-01,Operating Expenses,Payroll & Contractors,Company-wide,-56009.3
+2026-01-01,Income,Sales,Amazon CA,18520.8
+2026-01-01,Income,Sales,Amazon US,226461.05
+2026-01-01,Income,Sales,Shopify CA,16550.15
+2026-01-01,Income,Sales,Shopify US,298020.31
+2026-01-01,Income,Sales,Wayfair US,38661.69
+2026-01-01,Income,Sales Returns,Amazon CA,-8960.95
+2026-01-01,Income,Sales Returns,Amazon US,-64300.09
+2026-01-01,Income,Sales Returns,Shopify CA,-3503.03
+2026-01-01,Income,Sales Returns,Shopify US,-31489.98
+2026-01-01,Income,Sales Returns,Wayfair US,-5879.33
+2026-01-01,Operating Expenses,Shipping & Packaging,Company-wide,-3309.72
+2026-01-01,Operating Expenses,Shipping & Packaging,Shopify US,-23841.94
+2026-01-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-622.04
+2026-01-01,Marketplace Fees,Shopify US Fees,Shopify US,-8921.96
+2026-01-01,Operating Expenses,Software & Services,Company-wide,-12799.96
+2026-01-01,Operating Expenses,Warehouse,Company-wide,-19349.98
+2026-01-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1814.58
+2026-02-01,Operating Expenses,Accounting & Tax,Company-wide,-2062.98
+2026-02-01,Operating Expenses,Admin Expenses,Company-wide,-3482.4
+2026-02-01,Operating Expenses,Advertising,Amazon CA,-1864.56
+2026-02-01,Operating Expenses,Advertising,Amazon US,-22634.5
+2026-02-01,Operating Expenses,Advertising,Shopify CA,-3787.27
+2026-02-01,Operating Expenses,Advertising,Shopify US,-45336.66
+2026-02-01,Operating Expenses,Advertising,Wayfair US,-1001.79
+2026-02-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-2873.84
+2026-02-01,Marketplace Fees,Amazon US Fees,Amazon US,-42393.77
+2026-02-01,Operating Expenses,Bank Fees,Company-wide,-1541.34
+2026-02-01,Cost of Goods Sold,COGS,Amazon CA,-4120.24
+2026-02-01,Cost of Goods Sold,COGS,Amazon US,-64279.25
+2026-02-01,Cost of Goods Sold,COGS,Shopify CA,-6032.47
+2026-02-01,Cost of Goods Sold,COGS,Shopify US,-81339.57
+2026-02-01,Cost of Goods Sold,COGS,Wayfair US,-17358.69
+2026-02-01,Cost of Goods Sold,COGS Returns,Amazon CA,903.88
+2026-02-01,Cost of Goods Sold,COGS Returns,Amazon US,5804.68
+2026-02-01,Cost of Goods Sold,COGS Returns,Shopify CA,628.82
+2026-02-01,Cost of Goods Sold,COGS Returns,Shopify US,4864.02
+2026-02-01,Cost of Goods Sold,COGS Returns,Wayfair US,916.14
+2026-02-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-10391.1
+2026-02-01,Operating Expenses,Payroll & Contractors,Company-wide,-54987.31
+2026-02-01,Income,Sales,Amazon CA,13040.07
+2026-02-01,Income,Sales,Amazon US,200225.72
+2026-02-01,Income,Sales,Shopify CA,19657.2
+2026-02-01,Income,Sales,Shopify US,262262.11
+2026-02-01,Income,Sales,Wayfair US,33343.38
+2026-02-01,Income,Sales Returns,Amazon CA,-6179.97
+2026-02-01,Income,Sales Returns,Amazon US,-43740.0
+2026-02-01,Income,Sales Returns,Shopify CA,-3900.5
+2026-02-01,Income,Sales Returns,Shopify US,-27724.15
+2026-02-01,Income,Sales Returns,Wayfair US,-4089.64
+2026-02-01,Operating Expenses,Shipping & Packaging,Company-wide,-2839.78
+2026-02-01,Operating Expenses,Shipping & Packaging,Shopify US,-22959.13
+2026-02-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-788.4
+2026-02-01,Marketplace Fees,Shopify US Fees,Shopify US,-8495.05
+2026-02-01,Operating Expenses,Software & Services,Company-wide,-13783.08
+2026-02-01,Operating Expenses,Warehouse,Company-wide,-17468.54
+2026-02-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1435.99
+2026-03-01,Operating Expenses,Accounting & Tax,Company-wide,-2035.65
+2026-03-01,Operating Expenses,Admin Expenses,Company-wide,-3464.5
+2026-03-01,Operating Expenses,Advertising,Amazon CA,-2058.6
+2026-03-01,Operating Expenses,Advertising,Amazon US,-22179.69
+2026-03-01,Operating Expenses,Advertising,Shopify CA,-5018.4
+2026-03-01,Operating Expenses,Advertising,Shopify US,-52790.16
+2026-03-01,Operating Expenses,Advertising,Wayfair US,-1326.48
+2026-03-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-3584.38
+2026-03-01,Marketplace Fees,Amazon US Fees,Amazon US,-48874.6
+2026-03-01,Operating Expenses,Bank Fees,Company-wide,-1519.45
+2026-03-01,Cost of Goods Sold,COGS,Amazon CA,-4740.25
+2026-03-01,Cost of Goods Sold,COGS,Amazon US,-71579.41
+2026-03-01,Cost of Goods Sold,COGS,Shopify CA,-7095.66
+2026-03-01,Cost of Goods Sold,COGS,Shopify US,-102051.01
+2026-03-01,Cost of Goods Sold,COGS,Wayfair US,-21710.42
+2026-03-01,Cost of Goods Sold,COGS Returns,Amazon CA,580.9
+2026-03-01,Cost of Goods Sold,COGS Returns,Amazon US,6997.49
+2026-03-01,Cost of Goods Sold,COGS Returns,Shopify CA,724.49
+2026-03-01,Cost of Goods Sold,COGS Returns,Shopify US,4971.26
+2026-03-01,Cost of Goods Sold,COGS Returns,Wayfair US,920.56
+2026-03-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-13461.59
+2026-03-01,Operating Expenses,Payroll & Contractors,Company-wide,-58315.2
+2026-03-01,Income,Sales,Amazon CA,15847.21
+2026-03-01,Income,Sales,Amazon US,217361.03
+2026-03-01,Income,Sales,Shopify CA,23878.68
+2026-03-01,Income,Sales,Shopify US,331470.61
+2026-03-01,Income,Sales,Wayfair US,44006.19
+2026-03-01,Income,Sales Returns,Amazon CA,-4145.46
+2026-03-01,Income,Sales Returns,Amazon US,-51109.23
+2026-03-01,Income,Sales Returns,Shopify CA,-4293.96
+2026-03-01,Income,Sales Returns,Shopify US,-28007.69
+2026-03-01,Income,Sales Returns,Wayfair US,-4134.81
+2026-03-01,Operating Expenses,Shipping & Packaging,Company-wide,-3497.2
+2026-03-01,Operating Expenses,Shipping & Packaging,Shopify US,-27906.43
+2026-03-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-925.77
+2026-03-01,Marketplace Fees,Shopify US Fees,Shopify US,-11021.36
+2026-03-01,Operating Expenses,Software & Services,Company-wide,-14277.49
+2026-03-01,Operating Expenses,Warehouse,Company-wide,-20740.52
+2026-03-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1964.63
+2026-04-01,Operating Expenses,Accounting & Tax,Company-wide,-2143.72
+2026-04-01,Operating Expenses,Admin Expenses,Company-wide,-3331.54
+2026-04-01,Operating Expenses,Advertising,Amazon CA,-1855.62
+2026-04-01,Operating Expenses,Advertising,Amazon US,-24821.15
+2026-04-01,Operating Expenses,Advertising,Shopify CA,-4796.42
+2026-04-01,Operating Expenses,Advertising,Shopify US,-46265.7
+2026-04-01,Operating Expenses,Advertising,Wayfair US,-1066.16
+2026-04-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-3339.81
+2026-04-01,Marketplace Fees,Amazon US Fees,Amazon US,-44286.73
+2026-04-01,Operating Expenses,Bank Fees,Company-wide,-1477.47
+2026-04-01,Cost of Goods Sold,COGS,Amazon CA,-4512.62
+2026-04-01,Cost of Goods Sold,COGS,Amazon US,-67935.39
+2026-04-01,Cost of Goods Sold,COGS,Shopify CA,-7228.42
+2026-04-01,Cost of Goods Sold,COGS,Shopify US,-87955.09
+2026-04-01,Cost of Goods Sold,COGS,Wayfair US,-19592.53
+2026-04-01,Cost of Goods Sold,COGS Returns,Amazon CA,836.84
+2026-04-01,Cost of Goods Sold,COGS Returns,Amazon US,6574.6
+2026-04-01,Cost of Goods Sold,COGS Returns,Shopify CA,431.0
+2026-04-01,Cost of Goods Sold,COGS Returns,Shopify US,4802.31
+2026-04-01,Cost of Goods Sold,COGS Returns,Wayfair US,943.41
+2026-04-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-11361.68
+2026-04-01,Operating Expenses,Payroll & Contractors,Company-wide,-55278.68
+2026-04-01,Income,Sales,Amazon CA,14110.08
+2026-04-01,Income,Sales,Amazon US,201531.99
+2026-04-01,Income,Sales,Shopify CA,22928.89
+2026-04-01,Income,Sales,Shopify US,299020.42
+2026-04-01,Income,Sales,Wayfair US,40650.34
+2026-04-01,Income,Sales Returns,Amazon CA,-6069.83
+2026-04-01,Income,Sales Returns,Amazon US,-47897.65
+2026-04-01,Income,Sales Returns,Shopify CA,-2589.05
+2026-04-01,Income,Sales Returns,Shopify US,-29564.2
+2026-04-01,Income,Sales Returns,Wayfair US,-4158.01
+2026-04-01,Operating Expenses,Shipping & Packaging,Company-wide,-3368.72
+2026-04-01,Operating Expenses,Shipping & Packaging,Shopify US,-24777.87
+2026-04-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-848.68
+2026-04-01,Marketplace Fees,Shopify US Fees,Shopify US,-9910.63
+2026-04-01,Operating Expenses,Software & Services,Company-wide,-13493.4
+2026-04-01,Operating Expenses,Warehouse,Company-wide,-20040.31
+2026-04-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1841.77
+2026-05-01,Operating Expenses,Accounting & Tax,Company-wide,-2075.9
+2026-05-01,Operating Expenses,Admin Expenses,Company-wide,-3438.37
+2026-05-01,Operating Expenses,Advertising,Amazon CA,-2041.82
+2026-05-01,Operating Expenses,Advertising,Amazon US,-26411.45
+2026-05-01,Operating Expenses,Advertising,Shopify CA,-4910.05
+2026-05-01,Operating Expenses,Advertising,Shopify US,-48566.7
+2026-05-01,Operating Expenses,Advertising,Wayfair US,-1165.01
+2026-05-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-3140.76
+2026-05-01,Marketplace Fees,Amazon US Fees,Amazon US,-46309.95
+2026-05-01,Operating Expenses,Bank Fees,Company-wide,-1518.98
+2026-05-01,Cost of Goods Sold,COGS,Amazon CA,-4349.49
+2026-05-01,Cost of Goods Sold,COGS,Amazon US,-70997.97
+2026-05-01,Cost of Goods Sold,COGS,Shopify CA,-7313.74
+2026-05-01,Cost of Goods Sold,COGS,Shopify US,-92070.26
+2026-05-01,Cost of Goods Sold,COGS,Wayfair US,-20245.65
+2026-05-01,Cost of Goods Sold,COGS Returns,Amazon CA,607.93
+2026-05-01,Cost of Goods Sold,COGS Returns,Amazon US,6890.1
+2026-05-01,Cost of Goods Sold,COGS Returns,Shopify CA,465.83
+2026-05-01,Cost of Goods Sold,COGS Returns,Shopify US,4994.16
+2026-05-01,Cost of Goods Sold,COGS Returns,Wayfair US,810.71
+2026-05-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-11059.65
+2026-05-01,Operating Expenses,Payroll & Contractors,Company-wide,-58040.58
+2026-05-01,Income,Sales,Amazon CA,13954.87
+2026-05-01,Income,Sales,Amazon US,227572.45
+2026-05-01,Income,Sales,Shopify CA,23456.04
+2026-05-01,Income,Sales,Shopify US,307327.63
+2026-05-01,Income,Sales,Wayfair US,41536.0
+2026-05-01,Income,Sales Returns,Amazon CA,-4041.22
+2026-05-01,Income,Sales Returns,Amazon US,-49977.34
+2026-05-01,Income,Sales Returns,Shopify CA,-2746.0
+2026-05-01,Income,Sales Returns,Shopify US,-27857.42
+2026-05-01,Income,Sales Returns,Wayfair US,-3854.22
+2026-05-01,Operating Expenses,Shipping & Packaging,Company-wide,-3634.99
+2026-05-01,Operating Expenses,Shipping & Packaging,Shopify US,-26527.84
+2026-05-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-926.75
+2026-05-01,Marketplace Fees,Shopify US Fees,Shopify US,-10062.36
+2026-05-01,Operating Expenses,Software & Services,Company-wide,-14283.24
+2026-05-01,Operating Expenses,Warehouse,Company-wide,-18769.96
+2026-05-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1990.16
+2026-06-01,Operating Expenses,Accounting & Tax,Company-wide,-2105.39
+2026-06-01,Operating Expenses,Admin Expenses,Company-wide,-3356.61
+2026-06-01,Operating Expenses,Advertising,Amazon CA,-1510.27
+2026-06-01,Operating Expenses,Advertising,Amazon US,-19662.96
+2026-06-01,Operating Expenses,Advertising,Shopify CA,-3664.37
+2026-06-01,Operating Expenses,Advertising,Shopify US,-42238.28
+2026-06-01,Operating Expenses,Advertising,Wayfair US,-1406.74
+2026-06-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-2553.44
+2026-06-01,Marketplace Fees,Amazon US Fees,Amazon US,-35916.88
+2026-06-01,Operating Expenses,Bank Fees,Company-wide,-1548.22
+2026-06-01,Cost of Goods Sold,COGS,Amazon CA,-3437.08
+2026-06-01,Cost of Goods Sold,COGS,Amazon US,-55557.97
+2026-06-01,Cost of Goods Sold,COGS,Shopify CA,-5819.11
+2026-06-01,Cost of Goods Sold,COGS,Shopify US,-82846.95
+2026-06-01,Cost of Goods Sold,COGS,Wayfair US,-21643.91
+2026-06-01,Cost of Goods Sold,COGS Returns,Amazon CA,391.69
+2026-06-01,Cost of Goods Sold,COGS Returns,Amazon US,6101.85
+2026-06-01,Cost of Goods Sold,COGS Returns,Shopify CA,375.25
+2026-06-01,Cost of Goods Sold,COGS Returns,Shopify US,4867.46
+2026-06-01,Cost of Goods Sold,COGS Returns,Wayfair US,1063.4
+2026-06-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-9652.73
+2026-06-01,Operating Expenses,Payroll & Contractors,Company-wide,-58604.63
+2026-06-01,Income,Sales,Amazon CA,11443.31
+2026-06-01,Income,Sales,Amazon US,173294.71
+2026-06-01,Income,Sales,Shopify CA,18938.24
+2026-06-01,Income,Sales,Shopify US,265262.73
+2026-06-01,Income,Sales,Wayfair US,45594.76
+2026-06-01,Income,Sales Returns,Amazon CA,-2902.99
+2026-06-01,Income,Sales Returns,Amazon US,-42284.44
+2026-06-01,Income,Sales Returns,Shopify CA,-2204.02
+2026-06-01,Income,Sales Returns,Shopify US,-27708.04
+2026-06-01,Income,Sales Returns,Wayfair US,-4621.64
+2026-06-01,Operating Expenses,Shipping & Packaging,Company-wide,-2938.3
+2026-06-01,Operating Expenses,Shipping & Packaging,Shopify US,-21224.86
+2026-06-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-675.38
+2026-06-01,Marketplace Fees,Shopify US Fees,Shopify US,-9074.2
+2026-06-01,Operating Expenses,Software & Services,Company-wide,-14456.82
+2026-06-01,Operating Expenses,Warehouse,Company-wide,-16437.11
+2026-06-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-2030.84
+2026-07-01,Operating Expenses,Accounting & Tax,Company-wide,-2244.22
+2026-07-01,Operating Expenses,Admin Expenses,Company-wide,-3365.12
+2026-07-01,Operating Expenses,Advertising,Amazon CA,-1668.55
+2026-07-01,Operating Expenses,Advertising,Amazon US,-23663.25
+2026-07-01,Operating Expenses,Advertising,Shopify CA,-4064.74
+2026-07-01,Operating Expenses,Advertising,Shopify US,-55143.21
+2026-07-01,Operating Expenses,Advertising,Wayfair US,-1237.62
+2026-07-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-2550.1
+2026-07-01,Marketplace Fees,Amazon US Fees,Amazon US,-43253.04
+2026-07-01,Operating Expenses,Bank Fees,Company-wide,-1571.78
+2026-07-01,Cost of Goods Sold,COGS,Amazon CA,-3417.77
+2026-07-01,Cost of Goods Sold,COGS,Amazon US,-65171.57
+2026-07-01,Cost of Goods Sold,COGS,Shopify CA,-6481.02
+2026-07-01,Cost of Goods Sold,COGS,Shopify US,-98716.64
+2026-07-01,Cost of Goods Sold,COGS,Wayfair US,-22446.97
+2026-07-01,Cost of Goods Sold,COGS Returns,Amazon CA,711.03
+2026-07-01,Cost of Goods Sold,COGS Returns,Amazon US,5720.48
+2026-07-01,Cost of Goods Sold,COGS Returns,Shopify CA,567.22
+2026-07-01,Cost of Goods Sold,COGS Returns,Shopify US,4213.79
+2026-07-01,Cost of Goods Sold,COGS Returns,Wayfair US,1068.71
+2026-07-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-11953.97
+2026-07-01,Operating Expenses,Payroll & Contractors,Company-wide,-57264.19
+2026-07-01,Income,Sales,Amazon CA,11556.37
+2026-07-01,Income,Sales,Amazon US,198864.3
+2026-07-01,Income,Sales,Shopify CA,21077.05
+2026-07-01,Income,Sales,Shopify US,337808.46
+2026-07-01,Income,Sales,Wayfair US,45339.45
+2026-07-01,Income,Sales Returns,Amazon CA,-5340.89
+2026-07-01,Income,Sales Returns,Amazon US,-40974.62
+2026-07-01,Income,Sales Returns,Shopify CA,-3250.63
+2026-07-01,Income,Sales Returns,Shopify US,-24110.85
+2026-07-01,Income,Sales Returns,Wayfair US,-5028.78
+2026-07-01,Operating Expenses,Shipping & Packaging,Company-wide,-3312.54
+2026-07-01,Operating Expenses,Shipping & Packaging,Shopify US,-25342.82
+2026-07-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-811.54
+2026-07-01,Marketplace Fees,Shopify US Fees,Shopify US,-10221.37
+2026-07-01,Operating Expenses,Software & Services,Company-wide,-13685.17
+2026-07-01,Operating Expenses,Warehouse,Company-wide,-18826.64
+2026-07-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-1911.88
+2026-08-01,Operating Expenses,Accounting & Tax,Company-wide,-2183.3
+2026-08-01,Operating Expenses,Admin Expenses,Company-wide,-3428.89
+2026-08-01,Operating Expenses,Advertising,Amazon CA,-2176.17
+2026-08-01,Operating Expenses,Advertising,Amazon US,-24503.23
+2026-08-01,Operating Expenses,Advertising,Shopify CA,-4040.51
+2026-08-01,Operating Expenses,Advertising,Shopify US,-54412.67
+2026-08-01,Operating Expenses,Advertising,Wayfair US,-1473.09
+2026-08-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-4023.99
+2026-08-01,Marketplace Fees,Amazon US Fees,Amazon US,-48302.96
+2026-08-01,Operating Expenses,Bank Fees,Company-wide,-1496.6
+2026-08-01,Cost of Goods Sold,COGS,Amazon CA,-5017.08
+2026-08-01,Cost of Goods Sold,COGS,Amazon US,-73144.05
+2026-08-01,Cost of Goods Sold,COGS,Shopify CA,-6039.51
+2026-08-01,Cost of Goods Sold,COGS,Shopify US,-102369.75
+2026-08-01,Cost of Goods Sold,COGS,Wayfair US,-24267.69
+2026-08-01,Cost of Goods Sold,COGS Returns,Amazon CA,727.62
+2026-08-01,Cost of Goods Sold,COGS Returns,Amazon US,6206.48
+2026-08-01,Cost of Goods Sold,COGS Returns,Shopify CA,517.5
+2026-08-01,Cost of Goods Sold,COGS Returns,Shopify US,6204.55
+2026-08-01,Cost of Goods Sold,COGS Returns,Wayfair US,1308.64
+2026-08-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-11793.34
+2026-08-01,Operating Expenses,Payroll & Contractors,Company-wide,-57648.86
+2026-08-01,Income,Sales,Amazon CA,16137.5
+2026-08-01,Income,Sales,Amazon US,219784.65
+2026-08-01,Income,Sales,Shopify CA,19249.14
+2026-08-01,Income,Sales,Shopify US,317919.06
+2026-08-01,Income,Sales,Wayfair US,48800.3
+2026-08-01,Income,Sales Returns,Amazon CA,-5557.29
+2026-08-01,Income,Sales Returns,Amazon US,-43190.78
+2026-08-01,Income,Sales Returns,Shopify CA,-2995.5
+2026-08-01,Income,Sales Returns,Shopify US,-36248.59
+2026-08-01,Income,Sales Returns,Wayfair US,-5817.87
+2026-08-01,Operating Expenses,Shipping & Packaging,Company-wide,-3700.6
+2026-08-01,Operating Expenses,Shipping & Packaging,Shopify US,-27761.02
+2026-08-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-725.37
+2026-08-01,Marketplace Fees,Shopify US Fees,Shopify US,-10273.56
+2026-08-01,Operating Expenses,Software & Services,Company-wide,-14120.61
+2026-08-01,Operating Expenses,Warehouse,Company-wide,-20092.11
+2026-08-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-2118.99
+2026-09-01,Operating Expenses,Accounting & Tax,Company-wide,-2194.71
+2026-09-01,Operating Expenses,Admin Expenses,Company-wide,-3606.37
+2026-09-01,Operating Expenses,Advertising,Amazon CA,-1942.73
+2026-09-01,Operating Expenses,Advertising,Amazon US,-20362.62
+2026-09-01,Operating Expenses,Advertising,Shopify CA,-3957.58
+2026-09-01,Operating Expenses,Advertising,Shopify US,-50053.41
+2026-09-01,Operating Expenses,Advertising,Wayfair US,-1452.89
+2026-09-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-3511.19
+2026-09-01,Marketplace Fees,Amazon US Fees,Amazon US,-40982.99
+2026-09-01,Operating Expenses,Bank Fees,Company-wide,-1515.43
+2026-09-01,Cost of Goods Sold,COGS,Amazon CA,-4806.84
+2026-09-01,Cost of Goods Sold,COGS,Amazon US,-64035.85
+2026-09-01,Cost of Goods Sold,COGS,Shopify CA,-6250.76
+2026-09-01,Cost of Goods Sold,COGS,Shopify US,-96566.91
+2026-09-01,Cost of Goods Sold,COGS,Wayfair US,-23955.38
+2026-09-01,Cost of Goods Sold,COGS Returns,Amazon CA,649.28
+2026-09-01,Cost of Goods Sold,COGS Returns,Amazon US,6928.24
+2026-09-01,Cost of Goods Sold,COGS Returns,Shopify CA,429.12
+2026-09-01,Cost of Goods Sold,COGS Returns,Shopify US,4544.01
+2026-09-01,Cost of Goods Sold,COGS Returns,Wayfair US,1185.48
+2026-09-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-11133.63
+2026-09-01,Operating Expenses,Payroll & Contractors,Company-wide,-56465.91
+2026-09-01,Income,Sales,Amazon CA,15556.44
+2026-09-01,Income,Sales,Amazon US,191005.06
+2026-09-01,Income,Sales,Shopify CA,20221.63
+2026-09-01,Income,Sales,Shopify US,306274.68
+2026-09-01,Income,Sales,Wayfair US,48982.71
+2026-09-01,Income,Sales Returns,Amazon CA,-4323.08
+2026-09-01,Income,Sales Returns,Amazon US,-47092.18
+2026-09-01,Income,Sales Returns,Shopify CA,-2706.9
+2026-09-01,Income,Sales Returns,Shopify US,-27067.47
+2026-09-01,Income,Sales Returns,Wayfair US,-5382.52
+2026-09-01,Operating Expenses,Shipping & Packaging,Company-wide,-3485.68
+2026-09-01,Operating Expenses,Shipping & Packaging,Shopify US,-25419.62
+2026-09-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-745.23
+2026-09-01,Marketplace Fees,Shopify US Fees,Shopify US,-10449.56
+2026-09-01,Operating Expenses,Software & Services,Company-wide,-14287.08
+2026-09-01,Operating Expenses,Warehouse,Company-wide,-18474.08
+2026-09-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-2207.37
+2026-10-01,Operating Expenses,Accounting & Tax,Company-wide,-2184.11
+2026-10-01,Operating Expenses,Admin Expenses,Company-wide,-3588.28
+2026-10-01,Operating Expenses,Advertising,Amazon CA,-1674.06
+2026-10-01,Operating Expenses,Advertising,Amazon US,-27078.59
+2026-10-01,Operating Expenses,Advertising,Shopify CA,-4268.05
+2026-10-01,Operating Expenses,Advertising,Shopify US,-54611.51
+2026-10-01,Operating Expenses,Advertising,Wayfair US,-1538.83
+2026-10-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-2782.74
+2026-10-01,Marketplace Fees,Amazon US Fees,Amazon US,-50679.83
+2026-10-01,Operating Expenses,Bank Fees,Company-wide,-1505.91
+2026-10-01,Cost of Goods Sold,COGS,Amazon CA,-3902.81
+2026-10-01,Cost of Goods Sold,COGS,Amazon US,-73931.7
+2026-10-01,Cost of Goods Sold,COGS,Shopify CA,-6087.98
+2026-10-01,Cost of Goods Sold,COGS,Shopify US,-105560.18
+2026-10-01,Cost of Goods Sold,COGS,Wayfair US,-27193.51
+2026-10-01,Cost of Goods Sold,COGS Returns,Amazon CA,673.54
+2026-10-01,Cost of Goods Sold,COGS Returns,Amazon US,6261.06
+2026-10-01,Cost of Goods Sold,COGS Returns,Shopify CA,575.34
+2026-10-01,Cost of Goods Sold,COGS Returns,Shopify US,5233.49
+2026-10-01,Cost of Goods Sold,COGS Returns,Wayfair US,1699.57
+2026-10-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-14053.71
+2026-10-01,Operating Expenses,Payroll & Contractors,Company-wide,-56398.64
+2026-10-01,Income,Sales,Amazon CA,12439.51
+2026-10-01,Income,Sales,Amazon US,223586.34
+2026-10-01,Income,Sales,Shopify CA,20555.35
+2026-10-01,Income,Sales,Shopify US,351908.93
+2026-10-01,Income,Sales,Wayfair US,56871.27
+2026-10-01,Income,Sales Returns,Amazon CA,-4518.18
+2026-10-01,Income,Sales Returns,Amazon US,-44510.31
+2026-10-01,Income,Sales Returns,Shopify CA,-3458.51
+2026-10-01,Income,Sales Returns,Shopify US,-30647.87
+2026-10-01,Income,Sales Returns,Wayfair US,-7554.45
+2026-10-01,Operating Expenses,Shipping & Packaging,Company-wide,-3877.8
+2026-10-01,Operating Expenses,Shipping & Packaging,Shopify US,-29228.25
+2026-10-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-787.8
+2026-10-01,Marketplace Fees,Shopify US Fees,Shopify US,-10991.92
+2026-10-01,Operating Expenses,Software & Services,Company-wide,-14263.55
+2026-10-01,Operating Expenses,Warehouse,Company-wide,-20697.72
+2026-10-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-2517.11
+2026-11-01,Operating Expenses,Accounting & Tax,Company-wide,-2140.31
+2026-11-01,Operating Expenses,Admin Expenses,Company-wide,-3464.49
+2026-11-01,Operating Expenses,Advertising,Amazon CA,-4018.5
+2026-11-01,Operating Expenses,Advertising,Amazon US,-49909.86
+2026-11-01,Operating Expenses,Advertising,Shopify CA,-5261.3
+2026-11-01,Operating Expenses,Advertising,Shopify US,-91538.04
+2026-11-01,Operating Expenses,Advertising,Wayfair US,-3128.02
+2026-11-01,Marketplace Fees,Amazon CA Fees,Amazon CA,-5074.13
+2026-11-01,Marketplace Fees,Amazon US Fees,Amazon US,-65701.43
+2026-11-01,Operating Expenses,Bank Fees,Company-wide,-1469.11
+2026-11-01,Cost of Goods Sold,COGS,Amazon CA,-6932.41
+2026-11-01,Cost of Goods Sold,COGS,Amazon US,-101479.15
+2026-11-01,Cost of Goods Sold,COGS,Shopify CA,-6781.12
+2026-11-01,Cost of Goods Sold,COGS,Shopify US,-135139.81
+2026-11-01,Cost of Goods Sold,COGS,Wayfair US,-40414.74
+2026-11-01,Cost of Goods Sold,COGS Returns,Amazon CA,1048.44
+2026-11-01,Cost of Goods Sold,COGS Returns,Amazon US,7439.57
+2026-11-01,Cost of Goods Sold,COGS Returns,Shopify CA,268.52
+2026-11-01,Cost of Goods Sold,COGS Returns,Shopify US,6097.74
+2026-11-01,Cost of Goods Sold,COGS Returns,Wayfair US,1655.86
+2026-11-01,Operating Expenses,Inbound Freight & Duties,Company-wide,-18693.39
+2026-11-01,Operating Expenses,Payroll & Contractors,Company-wide,-58193.13
+2026-11-01,Income,Sales,Amazon CA,21698.29
+2026-11-01,Income,Sales,Amazon US,327457.37
+2026-11-01,Income,Sales,Shopify CA,22583.98
+2026-11-01,Income,Sales,Shopify US,445902.24
+2026-11-01,Income,Sales,Wayfair US,81509.27
+2026-11-01,Income,Sales Returns,Amazon CA,-7667.1
+2026-11-01,Income,Sales Returns,Amazon US,-50923.31
+2026-11-01,Income,Sales Returns,Shopify CA,-1656.26
+2026-11-01,Income,Sales Returns,Shopify US,-34940.5
+2026-11-01,Income,Sales Returns,Wayfair US,-7533.88
+2026-11-01,Operating Expenses,Shipping & Packaging,Company-wide,-4747.98
+2026-11-01,Operating Expenses,Shipping & Packaging,Shopify US,-36698.39
+2026-11-01,Marketplace Fees,Shopify CA Fees,Shopify CA,-859.83
+2026-11-01,Marketplace Fees,Shopify US Fees,Shopify US,-14297.02
+2026-11-01,Operating Expenses,Software & Services,Company-wide,-14682.33
+2026-11-01,Operating Expenses,Warehouse,Company-wide,-29685.18
+2026-11-01,Marketplace Fees,Wayfair US Fees,Wayfair US,-3246.9
