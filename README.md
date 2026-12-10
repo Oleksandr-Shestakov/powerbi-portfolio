@@ -10,6 +10,17 @@ Data Analyst with a background in financial analysis. I build Power BI dashboard
 
 ## Projects
 
+### [Inventory Health Dashboard — stock, availability and frozen stock](05-inventory-dashboard/)
+**Real work project, rebuilt on synthetic data**
+
+Two large stock-control reports condensed into two pages: KPI cards with traffic-light statuses against norms, days of cover by velocity class, a stock-out risk list with the next container date, and a frozen-stock analysis using a hybrid YoY method per SKU.
+
+`inventory analytics` `as-of snapshot logic` `traffic-light KPIs` `excess stock model` `Python data generator`
+
+[![Inventory dashboard](05-inventory-dashboard/images/01_stock_and_availability.png)](05-inventory-dashboard/)
+
+---
+
 ### [Financial Performance Dashboard — P&L, budget and channel profitability](04-financial-dashboard/)
 **Real work project, rebuilt on synthetic data**
 

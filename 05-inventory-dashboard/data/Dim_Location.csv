@@ -1,0 +1,6 @@
+Location,LocationType,LocationSort
+Main warehouse,Own warehouse,1
+Amazon FBA,Marketplace,2
+3PL West,Third-party logistics,3
+Returns hub,Own warehouse,4
+Retail store,Store,5
